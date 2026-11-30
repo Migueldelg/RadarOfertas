@@ -156033,3 +156033,76 @@
 29/11/2026 19:49:40 [INFO   ] ============================================================
 29/11/2026 19:49:40 [INFO   ] FIN - 1 oferta publicada en Telegram
 29/11/2026 19:49:40 [INFO   ] ============================================================
+30/11/2026 02:22:16 [INFO   ] ============================================================
+30/11/2026 02:22:16 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+30/11/2026 02:22:16 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 30/11/2026 02:22
+30/11/2026 02:22:16 [INFO   ] ============================================================
+30/11/2026 02:22:16 [INFO   ] Historial cargado: 5 ASINs en ventana de 48h (ignorados 1 expirados)
+30/11/2026 02:22:16 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Alimentacion, Toallitas, Juguetes, Biberones
+30/11/2026 02:22:16 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+30/11/2026 02:22:16 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 7 dias (23/11 01:19)
+30/11/2026 02:22:16 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 1 dias (28/11 11:15)
+30/11/2026 02:22:16 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 3 dias (26/11 20:50)
+30/11/2026 02:22:16 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 2 dias (28/11 00:57)
+30/11/2026 02:22:16 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Alimentacion, Toallitas, Juguetes, Biberones]
+30/11/2026 02:22:16 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+30/11/2026 02:22:16 [INFO   ] 
+30/11/2026 02:22:16 [INFO   ] --- Categoria: Panales ---
+30/11/2026 02:22:20 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+30/11/2026 02:22:20 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1460
+30/11/2026 02:22:20 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:20 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:20 [INFO   ] 
+30/11/2026 02:22:20 [INFO   ] --- Categoria: Toallitas ---
+30/11/2026 02:22:22 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1440
+30/11/2026 02:22:22 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:22 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:22 [INFO   ] 
+30/11/2026 02:22:22 [INFO   ] --- Categoria: Cremas bebe ---
+30/11/2026 02:22:26 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 200 1378
+30/11/2026 02:22:26 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:26 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:26 [INFO   ] 
+30/11/2026 02:22:26 [INFO   ] --- Categoria: Leche en polvo ---
+30/11/2026 02:22:29 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 1392
+30/11/2026 02:22:29 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:29 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:29 [INFO   ] 
+30/11/2026 02:22:29 [INFO   ] --- Categoria: Chupetes ---
+30/11/2026 02:22:29 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 28/11 11:15 (hace 1 dias, faltan ~6 dias)
+30/11/2026 02:22:29 [INFO   ] 
+30/11/2026 02:22:29 [INFO   ] --- Categoria: Biberones ---
+30/11/2026 02:22:32 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1436
+30/11/2026 02:22:32 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:32 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:32 [INFO   ] 
+30/11/2026 02:22:32 [INFO   ] --- Categoria: Juguetes ---
+30/11/2026 02:22:36 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1438
+30/11/2026 02:22:36 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:36 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:36 [INFO   ] 
+30/11/2026 02:22:36 [INFO   ] --- Categoria: Baneras ---
+30/11/2026 02:22:38 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1457
+30/11/2026 02:22:38 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:38 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:38 [INFO   ] 
+30/11/2026 02:22:38 [INFO   ] --- Categoria: Camaras seguridad ---
+30/11/2026 02:22:38 [DEBUG  ]   Limite semanal OK: ultima publicacion hace 7 dias (supera los 7 requeridos)
+30/11/2026 02:22:41 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=camara+vigilancia+bebe HTTP/1.1" 200 1394
+30/11/2026 02:22:41 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:41 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:41 [INFO   ] 
+30/11/2026 02:22:41 [INFO   ] --- Categoria: Alimentacion ---
+30/11/2026 02:22:44 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 1391
+30/11/2026 02:22:44 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+30/11/2026 02:22:44 [INFO   ]   No hay productos con descuento en esta categoria
+30/11/2026 02:22:44 [INFO   ] 
+30/11/2026 02:22:44 [INFO   ] --- Categoria: Tronas ---
+30/11/2026 02:22:44 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 26/11 20:50 (hace 3 dias, faltan ~4 dias)
+30/11/2026 02:22:44 [INFO   ] 
+30/11/2026 02:22:44 [INFO   ] --- Categoria: Vajilla bebe ---
+30/11/2026 02:22:44 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 28/11 00:57 (hace 2 dias, faltan ~5 dias)
+30/11/2026 02:22:44 [INFO   ] 
+30/11/2026 02:22:44 [INFO   ] ============================================================
+30/11/2026 02:22:44 [INFO   ] RESULTADO: No hay ofertas nuevas para publicar en este ciclo
+30/11/2026 02:22:44 [INFO   ] ============================================================
