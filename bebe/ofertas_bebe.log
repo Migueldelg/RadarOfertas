@@ -159665,3 +159665,179 @@
 12/12/2026 02:03:06 [INFO   ] ============================================================
 12/12/2026 02:03:06 [INFO   ] FIN - 1 oferta publicada en Telegram
 12/12/2026 02:03:06 [INFO   ] ============================================================
+12/12/2026 17:37:12 [INFO   ] ============================================================
+12/12/2026 17:37:12 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+12/12/2026 17:37:12 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 12/12/2026 17:37
+12/12/2026 17:37:12 [INFO   ] ============================================================
+12/12/2026 17:37:12 [INFO   ] Historial cargado: 2 ASINs en ventana de 48h (ignorados 0 expirados)
+12/12/2026 17:37:12 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Vajilla bebe, Toallitas, Camaras seguridad, Cremas bebe
+12/12/2026 17:37:12 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+12/12/2026 17:37:12 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 3 dias (09/12 09:01)
+12/12/2026 17:37:12 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 6 dias (05/12 23:43)
+12/12/2026 17:37:12 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 15 dias (26/11 20:50)
+12/12/2026 17:37:12 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 0 dias (12/12 02:03)
+12/12/2026 17:37:12 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Vajilla bebe, Toallitas, Camaras seguridad, Cremas bebe]
+12/12/2026 17:37:12 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+12/12/2026 17:37:12 [INFO   ] 
+12/12/2026 17:37:12 [INFO   ] --- Categoria: Panales ---
+12/12/2026 17:37:16 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+12/12/2026 17:37:17 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:37:17 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 8s
+12/12/2026 17:37:28 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:37:28 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 18s
+12/12/2026 17:37:49 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:37:49 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+12/12/2026 17:37:49 [WARNING]   No se pudo obtener la pagina, saltando categoria
+12/12/2026 17:37:49 [INFO   ] 
+12/12/2026 17:37:49 [INFO   ] --- Categoria: Toallitas ---
+12/12/2026 17:37:51 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:37:51 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 6s
+12/12/2026 17:38:00 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:38:00 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 20s
+12/12/2026 17:38:24 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+12/12/2026 17:38:24 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+12/12/2026 17:38:24 [WARNING]   No se pudo obtener la pagina, saltando categoria
+12/12/2026 17:38:24 [INFO   ] 
+12/12/2026 17:38:24 [INFO   ] --- Categoria: Cremas bebe ---
+12/12/2026 17:38:27 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+12/12/2026 17:38:27 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 9s
+12/12/2026 17:38:39 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 200 None
+12/12/2026 17:38:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 32% para ASIN B09ZFKTSK1
+12/12/2026 17:38:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0BGHZFFWS
+12/12/2026 17:38:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 22% para ASIN B08PFNR7C6
+12/12/2026 17:38:40 [INFO   ]   Scraped: 20 productos (3 con oferta, 17 sin descuento)
+12/12/2026 17:38:40 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+12/12/2026 17:38:40 [DEBUG  ]     1. [B09ZFKTSK1] Bepanthol Pomada Protectora Bebé 2x100 g | 32% dto | 0 vals | 0 ventas
+12/12/2026 17:38:40 [DEBUG  ]     2. [B08PFNR7C6] Mitosyl Pomada Protectora, irritaciones de pañal,  | 22% dto | 0 vals | 0 ventas
+12/12/2026 17:38:40 [DEBUG  ]     3. [B0BGHZFFWS] Johnson's Baby Crema protectora para pañal (1x100  | 13% dto | 0 vals | 0 ventas
+12/12/2026 17:38:40 [INFO   ]   ELEGIDO para categoria: Bepanthol Pomada Protectora Bebé 2x100 g... (32% dto, 0 valoraciones, ASIN: B09ZFKTSK1)
+12/12/2026 17:38:40 [INFO   ] 
+12/12/2026 17:38:40 [INFO   ] --- Categoria: Leche en polvo ---
+12/12/2026 17:38:44 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 None
+12/12/2026 17:38:44 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+12/12/2026 17:38:44 [INFO   ]   No hay productos con descuento en esta categoria
+12/12/2026 17:38:44 [INFO   ] 
+12/12/2026 17:38:44 [INFO   ] --- Categoria: Chupetes ---
+12/12/2026 17:38:44 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 05/12 23:43 (hace 6 dias, faltan ~1 dias)
+12/12/2026 17:38:44 [INFO   ] 
+12/12/2026 17:38:44 [INFO   ] --- Categoria: Biberones ---
+12/12/2026 17:38:48 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 36% para ASIN B0BWFLY8HV
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0BWFNBJ7C
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0BWFM6PBN
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 46% para ASIN B09V5M8N52
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 44% para ASIN B0BWFJL62B
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0CLRRYGCW
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0BWFMQMV8
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0CLS3Z9GH
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 29% para ASIN B0BWFLPZ5G
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 27% para ASIN B0CLRSL2HD
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 19% para ASIN B0FN8DZZC6
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 37% para ASIN B0DBZD9NFD
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8BMP5J
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B0FZKP272F
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0BWFMKJVW
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0CLRQKMKJ
+12/12/2026 17:38:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 12% para ASIN B09KCQNCFW
+12/12/2026 17:38:48 [INFO   ]   Scraped: 20 productos (17 con oferta, 3 sin descuento)
+12/12/2026 17:38:48 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+12/12/2026 17:38:48 [DEBUG  ]     1. [B09V5M8N52] Tommee Tippee Biberones, 150ml | 46% dto | 0 vals | 0 ventas
+12/12/2026 17:38:48 [DEBUG  ]     2. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón de cristal  | 44% dto | 0 vals | 500 ventas
+12/12/2026 17:38:48 [DEBUG  ]     3. [B0DBZD9NFD] Philips avent | 37% dto | 0 vals | 300 ventas
+12/12/2026 17:38:48 [DEBUG  ]     4. [B0BWFLY8HV] Philips Avent Set de regalo para recién nacidos: 4 | 36% dto | 0 vals | 2 ventas
+12/12/2026 17:38:48 [DEBUG  ]     5. [B0CLRRYGCW] NUK Perfect Match Start Set de Biberones para Reci | 30% dto | 0 vals | 200 ventas
+12/12/2026 17:38:48 [INFO   ]   ELEGIDO para categoria: Tommee Tippee Biberones, 150ml... (46% dto, 0 valoraciones, ASIN: B09V5M8N52)
+12/12/2026 17:38:48 [INFO   ] 
+12/12/2026 17:38:48 [INFO   ] --- Categoria: Juguetes ---
+12/12/2026 17:38:52 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0GT959R99
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 17% para ASIN B0D3V29D22
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 27% para ASIN B07N1JP56L
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0F9FKPKWN
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0F2HRNW75
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0H1RMCVJH
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B0CFX5H5MJ
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0C2HWHXJK
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0D89W954H
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B0DJRHDH7D
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0DF7G15MC
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 28% para ASIN B082G4QRKL
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THY7P23
+12/12/2026 17:38:53 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B08X126LFP
+12/12/2026 17:38:53 [INFO   ]   Scraped: 20 productos (14 con oferta, 6 sin descuento)
+12/12/2026 17:38:53 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+12/12/2026 17:38:53 [DEBUG  ]     1. [B082G4QRKL] CubicFun Dinosaurio Interactivo Juguetes Niños 1 A | 28% dto | 0 vals | 800 ventas
+12/12/2026 17:38:53 [DEBUG  ]     2. [B07N1JP56L] Fisher-Price Peluche Nutria para Bebés Snoogle & S | 27% dto | 0 vals | 0 ventas
+12/12/2026 17:38:53 [DEBUG  ]     3. [B0F9FKPKWN] Juguetes Bebes 0 6 8 12 Meses, Sonajeros Bebes 0-1 | 26% dto | 0 vals | 300 ventas
+12/12/2026 17:38:53 [DEBUG  ]     4. [B0CFX5H5MJ] hahaland Juguetes Bebes 6-12 Meses, Animales Granj | 24% dto | 0 vals | 0 ventas
+12/12/2026 17:38:53 [DEBUG  ]     5. [B0D3V29D22] Wootoyz Juguetes Bebes 0 3 6 9 12 Meses, Sonajeros | 17% dto | 0 vals | 100 ventas
+12/12/2026 17:38:53 [INFO   ]   ELEGIDO para categoria: CubicFun Dinosaurio Interactivo Juguetes Niño... (28% dto, 0 valoraciones, ASIN: B082G4QRKL)
+12/12/2026 17:38:53 [INFO   ] 
+12/12/2026 17:38:53 [INFO   ] --- Categoria: Baneras ---
+12/12/2026 17:38:57 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 5% para ASIN B0GLQX4PN4
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 19% para ASIN B0H417LQSR
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 5% para ASIN B0GLQKQJWY
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 5% para ASIN B0GLQ69KSZ
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 40% para ASIN B0GL1WN7LN
+12/12/2026 17:38:58 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+12/12/2026 17:38:58 [INFO   ]   Scraped: 20 productos (6 con oferta, 14 sin descuento)
+12/12/2026 17:38:58 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+12/12/2026 17:38:58 [DEBUG  ]     1. [B0GL1WN7LN] Bañera Plegable Bebé, para Hogares Pequeños, Plega | 40% dto | 0 vals | 0 ventas
+12/12/2026 17:38:58 [DEBUG  ]     2. [B0H417LQSR] Orzbow Bañera Plegable Bebé con Patas, Altura Ajus | 19% dto | 0 vals | 0 ventas
+12/12/2026 17:38:58 [DEBUG  ]     3. [B0GR1LLCXD] Chicco Cambiador Plegable Soft Bubble Armonía, Cam | 11% dto | 0 vals | 50 ventas
+12/12/2026 17:38:58 [DEBUG  ]     4. [B0GLQX4PN4] Twinly Bubbly Bañera Cambiador Bebé Plegable con P | 5% dto | 0 vals | 0 ventas
+12/12/2026 17:38:58 [DEBUG  ]     5. [B0GLQKQJWY] Twinly Bubbly Bañera Cambiador Bebé Plegable con P | 5% dto | 0 vals | 0 ventas
+12/12/2026 17:38:58 [INFO   ]   ELEGIDO para categoria: Bañera Plegable Bebé, para Hogares Pequeños, ... (40% dto, 0 valoraciones, ASIN: B0GL1WN7LN)
+12/12/2026 17:38:58 [INFO   ] 
+12/12/2026 17:38:58 [INFO   ] --- Categoria: Camaras seguridad ---
+12/12/2026 17:38:58 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 09/12 09:01 (hace 3 dias, faltan ~4 dias)
+12/12/2026 17:38:58 [INFO   ] 
+12/12/2026 17:38:58 [INFO   ] --- Categoria: Alimentacion ---
+12/12/2026 17:39:01 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+12/12/2026 17:39:02 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+12/12/2026 17:39:02 [INFO   ]   No hay productos con descuento en esta categoria
+12/12/2026 17:39:02 [INFO   ] 
+12/12/2026 17:39:02 [INFO   ] --- Categoria: Tronas ---
+12/12/2026 17:39:02 [DEBUG  ]   Limite semanal OK: ultima publicacion hace 15 dias (supera los 7 requeridos)
+12/12/2026 17:39:05 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=trona+bebe HTTP/1.1" 200 None
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0CRZ6KCMR
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0CKLKZ181
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B07KXNSQ5V
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B07GDVLMT5
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0D9KFC2HJ
+12/12/2026 17:39:06 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0F24LQS29
+12/12/2026 17:39:06 [INFO   ]   Scraped: 20 productos (6 con oferta, 14 sin descuento)
+12/12/2026 17:39:06 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+12/12/2026 17:39:06 [DEBUG  ]     1. [B0D9KFC2HJ] Chicco Zest Trona Evolutiva para Comida para Niños | 33% dto | 0 vals | 0 ventas
+12/12/2026 17:39:06 [DEBUG  ]     2. [B0CRZ6KCMR] Bebeconfort Lily Trona, 9-15 kg, Mineral Green | 25% dto | 0 vals | 0 ventas
+12/12/2026 17:39:06 [DEBUG  ]     3. [B0F24LQS29] PEG Prima Pappa Follow Me Trona Reclinable para Be | 16% dto | 0 vals | 0 ventas
+12/12/2026 17:39:06 [DEBUG  ]     4. [B07KXNSQ5V] kk Kinderkraft Trona Bebé Ajustable YUMMY, Hasta 3 | 15% dto | 0 vals | 0 ventas
+12/12/2026 17:39:06 [DEBUG  ]     5. [B07GDVLMT5] kk Kinderkraft Trona Bebé Ajustable Yummy, Bandeja | 15% dto | 0 vals | 0 ventas
+12/12/2026 17:39:06 [INFO   ]   ELEGIDO para categoria: Chicco Zest Trona Evolutiva para Comida para ... (33% dto, 0 valoraciones, ASIN: B0D9KFC2HJ)
+12/12/2026 17:39:06 [INFO   ] 
+12/12/2026 17:39:06 [INFO   ] --- Categoria: Vajilla bebe ---
+12/12/2026 17:39:06 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 12/12 02:03 (hace 0 dias, faltan ~7 dias)
+12/12/2026 17:39:06 [INFO   ] 
+12/12/2026 17:39:06 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+12/12/2026 17:39:06 [INFO   ]   1. [B09V5M8N52] Tommee Tippee Biberones, 150ml... | 46% dto | cat: Biberones
+12/12/2026 17:39:06 [INFO   ]   2. [B0GL1WN7LN] Bañera Plegable Bebé, para Hogares Peque... | 40% dto | cat: Baneras
+12/12/2026 17:39:06 [INFO   ]   3. [B0D9KFC2HJ] Chicco Zest Trona Evolutiva para Comida ... | 33% dto | cat: Tronas
+12/12/2026 17:39:06 [INFO   ]   4. [B09ZFKTSK1] Bepanthol Pomada Protectora Bebé 2x100 g... | 32% dto | cat: Cremas bebe [cat. reciente]
+12/12/2026 17:39:06 [INFO   ]   5. [B082G4QRKL] CubicFun Dinosaurio Interactivo Juguetes... | 28% dto | cat: Juguetes
+12/12/2026 17:39:06 [INFO   ] 
+12/12/2026 17:39:06 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+12/12/2026 17:39:06 [INFO   ]     Titulo:    Tommee Tippee Biberones, 150ml
+12/12/2026 17:39:06 [INFO   ]     Categoria: Biberones | Descuento: 46%
+12/12/2026 17:39:06 [INFO   ]     Precio:    7,55 € (antes: 14,04 €)
+12/12/2026 17:39:06 [INFO   ]     ASIN:      B09V5M8N52 | Valoraciones: 0 | Ventas: 0
+12/12/2026 17:39:06 [INFO   ]     URL:       https://www.amazon.es/dp/B09V5M8N52?tag=juegosenoferta-21
+12/12/2026 17:39:06 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/51xtxEAyq6L._AC_UL320_.jpg
+12/12/2026 17:39:06 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+12/12/2026 17:39:06 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1151
+12/12/2026 17:39:06 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+12/12/2026 17:39:06 [DEBUG  ] Historial de categorias actualizado: Biberones, Vajilla bebe, Toallitas, Camaras seguridad
+12/12/2026 17:39:06 [INFO   ] 
+12/12/2026 17:39:06 [INFO   ] ============================================================
+12/12/2026 17:39:06 [INFO   ] FIN - 1 oferta publicada en Telegram
+12/12/2026 17:39:06 [INFO   ] ============================================================
