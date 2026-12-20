@@ -163213,3 +163213,73 @@
 20/12/2026 03:12:46 [INFO   ] ============================================================
 20/12/2026 03:12:46 [INFO   ] FIN - 1 oferta publicada en Telegram
 20/12/2026 03:12:46 [INFO   ] ============================================================
+20/12/2026 11:28:51 [INFO   ] ============================================================
+20/12/2026 11:28:51 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+20/12/2026 11:28:51 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 20/12/2026 11:28
+20/12/2026 11:28:51 [INFO   ] ============================================================
+20/12/2026 11:28:51 [INFO   ] Historial cargado: 9 ASINs en ventana de 48h (ignorados 1 expirados)
+20/12/2026 11:28:51 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Panales, Toallitas, Toallitas, Biberones
+20/12/2026 11:28:51 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+20/12/2026 11:28:51 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 3 dias (17/12 01:40)
+20/12/2026 11:28:51 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 6 dias (14/12 00:29)
+20/12/2026 11:28:51 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 4 dias (15/12 15:13)
+20/12/2026 11:28:51 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 1 dias (19/12 03:31)
+20/12/2026 11:28:51 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Panales, Toallitas, Toallitas, Biberones]
+20/12/2026 11:28:51 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+20/12/2026 11:28:51 [INFO   ] 
+20/12/2026 11:28:51 [INFO   ] --- Categoria: Panales ---
+20/12/2026 11:28:53 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+20/12/2026 11:28:53 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1460
+20/12/2026 11:28:54 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:28:54 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:28:54 [INFO   ] 
+20/12/2026 11:28:54 [INFO   ] --- Categoria: Toallitas ---
+20/12/2026 11:28:56 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1448
+20/12/2026 11:28:56 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:28:56 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:28:56 [INFO   ] 
+20/12/2026 11:28:56 [INFO   ] --- Categoria: Cremas bebe ---
+20/12/2026 11:28:59 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 200 1388
+20/12/2026 11:28:59 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:28:59 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:28:59 [INFO   ] 
+20/12/2026 11:28:59 [INFO   ] --- Categoria: Leche en polvo ---
+20/12/2026 11:29:02 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 1393
+20/12/2026 11:29:02 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:29:02 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:29:02 [INFO   ] 
+20/12/2026 11:29:02 [INFO   ] --- Categoria: Chupetes ---
+20/12/2026 11:29:02 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 14/12 00:29 (hace 6 dias, faltan ~1 dias)
+20/12/2026 11:29:02 [INFO   ] 
+20/12/2026 11:29:02 [INFO   ] --- Categoria: Biberones ---
+20/12/2026 11:29:06 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1442
+20/12/2026 11:29:06 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:29:06 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:29:06 [INFO   ] 
+20/12/2026 11:29:06 [INFO   ] --- Categoria: Juguetes ---
+20/12/2026 11:29:08 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1440
+20/12/2026 11:29:08 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:29:08 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:29:08 [INFO   ] 
+20/12/2026 11:29:08 [INFO   ] --- Categoria: Baneras ---
+20/12/2026 11:29:12 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 1458
+20/12/2026 11:29:12 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:29:12 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:29:12 [INFO   ] 
+20/12/2026 11:29:12 [INFO   ] --- Categoria: Camaras seguridad ---
+20/12/2026 11:29:12 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 17/12 01:40 (hace 3 dias, faltan ~4 dias)
+20/12/2026 11:29:12 [INFO   ] 
+20/12/2026 11:29:12 [INFO   ] --- Categoria: Alimentacion ---
+20/12/2026 11:29:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 1392
+20/12/2026 11:29:14 [INFO   ]   Scraped: 0 productos (0 con oferta, 0 sin descuento)
+20/12/2026 11:29:14 [INFO   ]   No hay productos con descuento en esta categoria
+20/12/2026 11:29:14 [INFO   ] 
+20/12/2026 11:29:14 [INFO   ] --- Categoria: Tronas ---
+20/12/2026 11:29:14 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 15/12 15:13 (hace 4 dias, faltan ~3 dias)
+20/12/2026 11:29:14 [INFO   ] 
+20/12/2026 11:29:14 [INFO   ] --- Categoria: Vajilla bebe ---
+20/12/2026 11:29:14 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 19/12 03:31 (hace 1 dias, faltan ~6 dias)
+20/12/2026 11:29:14 [INFO   ] 
+20/12/2026 11:29:14 [INFO   ] ============================================================
+20/12/2026 11:29:14 [INFO   ] RESULTADO: No hay ofertas nuevas para publicar en este ciclo
+20/12/2026 11:29:14 [INFO   ] ============================================================
