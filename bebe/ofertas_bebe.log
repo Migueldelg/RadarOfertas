@@ -163531,3 +163531,209 @@
 21/12/2026 00:16:28 [INFO   ] ============================================================
 21/12/2026 00:16:28 [INFO   ] RESULTADO: No hay ofertas nuevas para publicar en este ciclo
 21/12/2026 00:16:28 [INFO   ] ============================================================
+21/12/2026 09:58:16 [INFO   ] ============================================================
+21/12/2026 09:58:16 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+21/12/2026 09:58:16 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 21/12/2026 09:58
+21/12/2026 09:58:16 [INFO   ] ============================================================
+21/12/2026 09:58:16 [INFO   ] Historial cargado: 6 ASINs en ventana de 48h (ignorados 3 expirados)
+21/12/2026 09:58:16 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Cremas bebe, Panales, Toallitas, Toallitas
+21/12/2026 09:58:16 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+21/12/2026 09:58:16 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 4 dias (17/12 01:40)
+21/12/2026 09:58:16 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 7 dias (14/12 00:29)
+21/12/2026 09:58:16 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 5 dias (15/12 15:13)
+21/12/2026 09:58:16 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 2 dias (19/12 03:31)
+21/12/2026 09:58:16 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Cremas bebe, Panales, Toallitas, Toallitas]
+21/12/2026 09:58:16 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+21/12/2026 09:58:16 [INFO   ] 
+21/12/2026 09:58:16 [INFO   ] --- Categoria: Panales ---
+21/12/2026 09:58:19 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+21/12/2026 09:58:20 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:20 [DEBUG  ]   Badge no encontrado; usando descuento calculado 28% para ASIN B0GNVGXK5F
+21/12/2026 09:58:20 [DEBUG  ]   Badge no encontrado; usando descuento calculado 7% para ASIN B01MUX5MUY
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 27% para ASIN B0BVMNLZM1
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 22% para ASIN B0976Z2GMQ
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 12% para ASIN B07C993Z69
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 12% para ASIN B092DQ5KSF
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B08CYCWD7R
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B0F4RL3MM5
+21/12/2026 09:58:21 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B0FLX4DK3F
+21/12/2026 09:58:21 [INFO   ]   Scraped: 20 productos (9 con oferta, 11 sin descuento)
+21/12/2026 09:58:21 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:21 [DEBUG  ]     1. [B0GNVGXK5F] Dodot Pañales Bebé Sensitive Talla 1 (2-5 kg), 172 | 28% dto | 0 vals | 2 ventas [MARCA PRIO]
+21/12/2026 09:58:21 [DEBUG  ]     2. [B0BVMNLZM1] Dodot Pañales Bebé Sensitive Talla 3 (6-10 kg), 19 | 27% dto | 0 vals | 1 ventas [MARCA PRIO]
+21/12/2026 09:58:21 [DEBUG  ]     3. [B0976Z2GMQ] Dodot Pañales Bebé Sensitive Talla 2 (4-8 kg), 198 | 22% dto | 0 vals | 2 ventas [MARCA PRIO]
+21/12/2026 09:58:21 [DEBUG  ]     4. [B0F4RL3MM5] Pañales LILLYDOO, talla 3 (6+ kg), 174 uds., con p | 15% dto | 0 vals | 0 ventas
+21/12/2026 09:58:21 [DEBUG  ]     5. [B08CYCWD7R] Huggies Extra Care Pañales para Recién Nacido con  | 13% dto | 0 vals | 300 ventas
+21/12/2026 09:58:21 [INFO   ]   DESCARTADO [ya publicado en <48h] Dodot Pañales Bebé Sensitive Talla 1 (2-5 kg)... (28% dto, ASIN: B0GNVGXK5F)
+21/12/2026 09:58:21 [INFO   ]   ELEGIDO para categoria: Dodot Pañales Bebé Sensitive Talla 3 (6-10 kg... (27% dto, 0 valoraciones, ASIN: B0BVMNLZM1) [marca prioritaria]
+21/12/2026 09:58:21 [INFO   ] 
+21/12/2026 09:58:21 [INFO   ] --- Categoria: Toallitas ---
+21/12/2026 09:58:24 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 28% para ASIN B082N3CB8G
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 29% para ASIN B0GCMVN3ZN
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GYDSVWS9
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B08MXSBRSB
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B08MXT5VDK
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0DD7L2JJW
+21/12/2026 09:58:24 [DEBUG  ]   Badge no encontrado; usando descuento calculado 17% para ASIN B085LQQ6MT
+21/12/2026 09:58:24 [INFO   ]   Scraped: 20 productos (7 con oferta, 13 sin descuento)
+21/12/2026 09:58:24 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:24 [DEBUG  ]     1. [B0GCMVN3ZN] Dodot Pure Aqua Toallitas con Textura Suave para b | 29% dto | 0 vals | 2 ventas [MARCA PRIO]
+21/12/2026 09:58:24 [DEBUG  ]     2. [B082N3CB8G] Dodot Toallitas Bebé Sensitive, 840 Toallitas (15  | 28% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:24 [DEBUG  ]     3. [B08MXSBRSB] WaterWipes Sensitive+ Newborn & Baby Wipes, 12 Paq | 21% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:24 [DEBUG  ]     4. [B0DD7L2JJW] WaterWipes Sensitive+ Hydrating Boost Wipes, 6 Paq | 18% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:24 [DEBUG  ]     5. [B085LQQ6MT] by Amazon Toallitas suaves para bebé, 1008 toallit | 17% dto | 0 vals | 0 ventas
+21/12/2026 09:58:24 [INFO   ]   DESCARTADO [ya publicado en <48h] Dodot Pure Aqua Toallitas con Textura Suave p... (29% dto, ASIN: B0GCMVN3ZN)
+21/12/2026 09:58:24 [INFO   ]   DESCARTADO [ya publicado en <48h] Dodot Toallitas Bebé Sensitive, 840 Toallitas... (28% dto, ASIN: B082N3CB8G)
+21/12/2026 09:58:24 [INFO   ]   ELEGIDO para categoria: WaterWipes Sensitive+ Newborn & Baby Wipes, 1... (21% dto, 0 valoraciones, ASIN: B08MXSBRSB) [marca prioritaria]
+21/12/2026 09:58:24 [INFO   ] 
+21/12/2026 09:58:24 [INFO   ] --- Categoria: Cremas bebe ---
+21/12/2026 09:58:28 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 200 None
+21/12/2026 09:58:29 [DEBUG  ]   Badge no encontrado; usando descuento calculado 32% para ASIN B09ZFKTSK1
+21/12/2026 09:58:29 [DEBUG  ]   Badge no encontrado; usando descuento calculado 36% para ASIN B0FN48MP5Y
+21/12/2026 09:58:29 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B07H98NP4F
+21/12/2026 09:58:29 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B08PFNR7C6
+21/12/2026 09:58:29 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0BGHZFFWS
+21/12/2026 09:58:29 [INFO   ]   Scraped: 20 productos (5 con oferta, 15 sin descuento)
+21/12/2026 09:58:29 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:29 [DEBUG  ]     1. [B0FN48MP5Y] Weleda Baby Derma - Crema Pañal Malva Blanca, Piel | 36% dto | 0 vals | 0 ventas
+21/12/2026 09:58:29 [DEBUG  ]     2. [B09ZFKTSK1] Bepanthol Pomada Protectora Bebé 2x100 g | 32% dto | 0 vals | 0 ventas
+21/12/2026 09:58:29 [DEBUG  ]     3. [B08PFNR7C6] Mitosyl Pomada Protectora, irritaciones de pañal,  | 21% dto | 0 vals | 0 ventas
+21/12/2026 09:58:29 [DEBUG  ]     4. [B0BGHZFFWS] Johnson's Baby Crema protectora para pañal (1x100  | 13% dto | 0 vals | 0 ventas
+21/12/2026 09:58:29 [DEBUG  ]     5. [B07H98NP4F] Suavinex, Pomada Intensiva Pañal Bebé, Crema con Ó | 9% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:29 [INFO   ]   DESCARTADO [ya publicado en <48h] Weleda Baby Derma - Crema Pañal Malva Blanca,... (36% dto, ASIN: B0FN48MP5Y)
+21/12/2026 09:58:29 [INFO   ]   DESCARTADO [ya publicado en <48h] Bepanthol Pomada Protectora Bebé 2x100 g... (32% dto, ASIN: B09ZFKTSK1)
+21/12/2026 09:58:29 [INFO   ]   ELEGIDO para categoria: Mitosyl Pomada Protectora, irritaciones de pa... (21% dto, 0 valoraciones, ASIN: B08PFNR7C6)
+21/12/2026 09:58:29 [INFO   ] 
+21/12/2026 09:58:29 [INFO   ] --- Categoria: Leche en polvo ---
+21/12/2026 09:58:31 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 None
+21/12/2026 09:58:32 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+21/12/2026 09:58:32 [INFO   ]   No hay productos con descuento en esta categoria
+21/12/2026 09:58:32 [INFO   ] 
+21/12/2026 09:58:32 [INFO   ] --- Categoria: Chupetes ---
+21/12/2026 09:58:32 [DEBUG  ]   Limite semanal OK: ultima publicacion hace 7 dias (supera los 7 requeridos)
+21/12/2026 09:58:36 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=chupetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 35% para ASIN B0FN8F1KPF
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0FBWW89XM
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0FBWVPR8G
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0DWFS7G4V
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B0FBWZQKBK
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0FN8FC9K6
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 19% para ASIN B0GYZ9MQVN
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0BZJGDYJK
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B0FP5Q5PLZ
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0FBWX9NVL
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 22% para ASIN B0FBWYZRZX
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0FHBMDYQS
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 35% para ASIN B0BRPVLPNH
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 29% para ASIN B0FBWZGSBL
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0BZJG257T
+21/12/2026 09:58:37 [DEBUG  ]   Badge no encontrado; usando descuento calculado 27% para ASIN B0FBWWG5BR
+21/12/2026 09:58:37 [INFO   ]   Scraped: 20 productos (14 con oferta, 6 sin descuento)
+21/12/2026 09:58:37 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:37 [DEBUG  ]     1. [B0BRPVLPNH] Suavinex, Chupete para Bebés de 0-6 Meses. Chupete | 35% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:37 [DEBUG  ]     2. [B0FN8F1KPF] Suavinex, Pack de 2 Chupetes para Bebés 6/18 Meses | 35% dto | 0 vals | 0 ventas [MARCA PRIO]
+21/12/2026 09:58:37 [DEBUG  ]     3. [B0FBWZGSBL] Philips Avent chupetes ultra air: diseño anatómico | 29% dto | 0 vals | 50 ventas
+21/12/2026 09:58:37 [DEBUG  ]     4. [B0FBWWG5BR] Philips Avent chupetes ultra air: diseño anatómico | 27% dto | 0 vals | 0 ventas
+21/12/2026 09:58:37 [DEBUG  ]     5. [B0FBWZQKBK] Philips Avent chupetes ultra air para día y noche: | 24% dto | 0 vals | 0 ventas
+21/12/2026 09:58:37 [INFO   ]   DESCARTADO [titulo similar a reciente] Suavinex, Chupete para Bebés de 0-6 Meses. Ch... (35% dto)
+21/12/2026 09:58:37 [INFO   ]   DESCARTADO [titulo similar a reciente] Suavinex, Pack de 2 Chupetes para Bebés 6/18 ... (35% dto)
+21/12/2026 09:58:37 [INFO   ]   ELEGIDO para categoria: Philips Avent chupetes ultra air: diseño anat... (29% dto, 0 valoraciones, ASIN: B0FBWZGSBL)
+21/12/2026 09:58:37 [INFO   ] 
+21/12/2026 09:58:37 [INFO   ] --- Categoria: Biberones ---
+21/12/2026 09:58:40 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 36% para ASIN B0BWFLY8HV
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0BWFNBJ7C
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 38% para ASIN B0CLRRWWN5
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 23% para ASIN B0BWFM6PBN
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0BWFMQMV8
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 44% para ASIN B0BWFJL62B
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0CLS3Z9GH
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 46% para ASIN B09V5M8N52
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 29% para ASIN B0BWFLPZ5G
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 19% para ASIN B0FN8DZZC6
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B07J2JQP9N
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0CLRQKMKJ
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0BWFLJBNJ
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8BMP5J
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 23% para ASIN B0BWFMKJVW
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0CLRT7NT3
+21/12/2026 09:58:40 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0DBZD9NFD
+21/12/2026 09:58:40 [INFO   ]   Scraped: 20 productos (17 con oferta, 3 sin descuento)
+21/12/2026 09:58:40 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:40 [DEBUG  ]     1. [B09V5M8N52] Tommee Tippee Biberones, 150ml | 46% dto | 0 vals | 0 ventas
+21/12/2026 09:58:40 [DEBUG  ]     2. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón de cristal  | 44% dto | 0 vals | 500 ventas
+21/12/2026 09:58:40 [DEBUG  ]     3. [B0CLRRWWN5] NUK Perfect Match Set de biberones | +3 meses | Se | 38% dto | 0 vals | 700 ventas
+21/12/2026 09:58:40 [DEBUG  ]     4. [B0BWFLY8HV] Philips Avent Set de regalo para recién nacidos: 4 | 36% dto | 0 vals | 2 ventas
+21/12/2026 09:58:40 [DEBUG  ]     5. [B0CLS3Z9GH] NUK Perfect Match Set de biberones | +0-6 meses |  | 30% dto | 0 vals | 200 ventas
+21/12/2026 09:58:40 [INFO   ]   ELEGIDO para categoria: Tommee Tippee Biberones, 150ml... (46% dto, 0 valoraciones, ASIN: B09V5M8N52)
+21/12/2026 09:58:40 [INFO   ] 
+21/12/2026 09:58:40 [INFO   ] --- Categoria: Juguetes ---
+21/12/2026 09:58:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0GFX13XBM
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 40% para ASIN B000JVVTCI
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0CWVNGSKR
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0DRJWY73C
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0D7ZRS4X9
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0GFPF813D
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+21/12/2026 09:58:43 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09RMZ55DJ
+21/12/2026 09:58:43 [INFO   ]   Scraped: 20 productos (9 con oferta, 11 sin descuento)
+21/12/2026 09:58:43 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:43 [DEBUG  ]     1. [B000JVVTCI] Nuby IcyBite Llaves Mordedor de Dentición con Gel  | 40% dto | 0 vals | 0 ventas
+21/12/2026 09:58:43 [DEBUG  ]     2. [B0GFPF813D] VTech-Baby Flamenco risueño Trona y sueño, Juguete | 30% dto | 0 vals | 0 ventas
+21/12/2026 09:58:43 [DEBUG  ]     3. [B0GFX13XBM] Leapfrog VTech - Mimoso mi Osito cariñoso Peluche  | 21% dto | 0 vals | 100 ventas
+21/12/2026 09:58:43 [DEBUG  ]     4. [B0D7ZRS4X9] Fisher-Price Laugh & Learn Mando Juego y Aprende,  | 20% dto | 0 vals | 0 ventas
+21/12/2026 09:58:43 [DEBUG  ]     5. [B0DRJWY73C] VTech-Baby Reproductor Musical Graba Canta y Baila | 14% dto | 0 vals | 0 ventas
+21/12/2026 09:58:43 [INFO   ]   DESCARTADO [titulo similar a reciente] Nuby IcyBite Llaves Mordedor de Dentición con... (40% dto)
+21/12/2026 09:58:43 [INFO   ]   DESCARTADO [titulo similar a reciente] VTech-Baby Flamenco risueño Trona y sueño, Ju... (30% dto)
+21/12/2026 09:58:43 [INFO   ]   ELEGIDO para categoria: Leapfrog VTech - Mimoso mi Osito cariñoso Pel... (21% dto, 0 valoraciones, ASIN: B0GFX13XBM)
+21/12/2026 09:58:43 [INFO   ] 
+21/12/2026 09:58:43 [INFO   ] --- Categoria: Baneras ---
+21/12/2026 09:58:46 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+21/12/2026 09:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+21/12/2026 09:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0FP5GM125
+21/12/2026 09:58:47 [INFO   ]   Scraped: 20 productos (1 con oferta, 19 sin descuento)
+21/12/2026 09:58:47 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+21/12/2026 09:58:47 [DEBUG  ]     1. [B0FP5GM125] Bebeconfort Asiento de Baño Giratorio con Juegos,  | 33% dto | 0 vals | 0 ventas
+21/12/2026 09:58:47 [INFO   ]   ELEGIDO para categoria: Bebeconfort Asiento de Baño Giratorio con Jue... (33% dto, 0 valoraciones, ASIN: B0FP5GM125)
+21/12/2026 09:58:47 [INFO   ] 
+21/12/2026 09:58:47 [INFO   ] --- Categoria: Camaras seguridad ---
+21/12/2026 09:58:47 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 17/12 01:40 (hace 4 dias, faltan ~3 dias)
+21/12/2026 09:58:47 [INFO   ] 
+21/12/2026 09:58:47 [INFO   ] --- Categoria: Alimentacion ---
+21/12/2026 09:58:51 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+21/12/2026 09:58:51 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+21/12/2026 09:58:51 [INFO   ]   No hay productos con descuento en esta categoria
+21/12/2026 09:58:51 [INFO   ] 
+21/12/2026 09:58:51 [INFO   ] --- Categoria: Tronas ---
+21/12/2026 09:58:51 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 15/12 15:13 (hace 5 dias, faltan ~2 dias)
+21/12/2026 09:58:51 [INFO   ] 
+21/12/2026 09:58:51 [INFO   ] --- Categoria: Vajilla bebe ---
+21/12/2026 09:58:51 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 19/12 03:31 (hace 2 dias, faltan ~5 dias)
+21/12/2026 09:58:51 [INFO   ] 
+21/12/2026 09:58:51 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+21/12/2026 09:58:51 [INFO   ]   1. [B09V5M8N52] Tommee Tippee Biberones, 150ml... | 46% dto | cat: Biberones
+21/12/2026 09:58:51 [INFO   ]   2. [B0FP5GM125] Bebeconfort Asiento de Baño Giratorio co... | 33% dto | cat: Baneras
+21/12/2026 09:58:51 [INFO   ]   3. [B0FBWZGSBL] Philips Avent chupetes ultra air: diseño... | 29% dto | cat: Chupetes
+21/12/2026 09:58:51 [INFO   ]   4. [B0BVMNLZM1] Dodot Pañales Bebé Sensitive Talla 3 (6-... | 27% dto | cat: Panales [marca prio] [cat. reciente]
+21/12/2026 09:58:51 [INFO   ]   5. [B08MXSBRSB] WaterWipes Sensitive+ Newborn & Baby Wip... | 21% dto | cat: Toallitas [marca prio] [cat. reciente]
+21/12/2026 09:58:51 [INFO   ]   6. [B08PFNR7C6] Mitosyl Pomada Protectora, irritaciones ... | 21% dto | cat: Cremas bebe [cat. reciente]
+21/12/2026 09:58:51 [INFO   ]   7. [B0GFX13XBM] Leapfrog VTech - Mimoso mi Osito cariños... | 21% dto | cat: Juguetes
+21/12/2026 09:58:51 [INFO   ] 
+21/12/2026 09:58:51 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+21/12/2026 09:58:51 [INFO   ]     Titulo:    Tommee Tippee Biberones, 150ml
+21/12/2026 09:58:51 [INFO   ]     Categoria: Biberones | Descuento: 46%
+21/12/2026 09:58:51 [INFO   ]     Precio:    7,55 € (antes: 14,04 €)
+21/12/2026 09:58:51 [INFO   ]     ASIN:      B09V5M8N52 | Valoraciones: 0 | Ventas: 0
+21/12/2026 09:58:51 [INFO   ]     URL:       https://www.amazon.es/dp/B09V5M8N52?tag=juegosenoferta-21
+21/12/2026 09:58:51 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/51xtxEAyq6L._AC_UL320_.jpg
+21/12/2026 09:58:51 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+21/12/2026 09:58:52 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1151
+21/12/2026 09:58:52 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+21/12/2026 09:58:52 [DEBUG  ] Historial de categorias actualizado: Biberones, Cremas bebe, Panales, Toallitas
+21/12/2026 09:58:52 [INFO   ] 
+21/12/2026 09:58:52 [INFO   ] ============================================================
+21/12/2026 09:58:52 [INFO   ] FIN - 1 oferta publicada en Telegram
+21/12/2026 09:58:52 [INFO   ] ============================================================
