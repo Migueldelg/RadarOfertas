@@ -164276,3 +164276,160 @@
 22/12/2026 18:38:46 [INFO   ] ============================================================
 22/12/2026 18:38:46 [INFO   ] FIN - 1 oferta publicada en Telegram
 22/12/2026 18:38:46 [INFO   ] ============================================================
+23/12/2026 00:56:34 [INFO   ] ============================================================
+23/12/2026 00:56:34 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+23/12/2026 00:56:34 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 23/12/2026 00:56
+23/12/2026 00:56:34 [INFO   ] ============================================================
+23/12/2026 00:56:34 [INFO   ] Historial cargado: 3 ASINs en ventana de 48h (ignorados 0 expirados)
+23/12/2026 00:56:34 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Juguetes, Chupetes, Biberones, Cremas bebe
+23/12/2026 00:56:34 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+23/12/2026 00:56:34 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 5 dias (17/12 01:40)
+23/12/2026 00:56:34 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 0 dias (22/12 02:32)
+23/12/2026 00:56:34 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 7 dias (15/12 15:13)
+23/12/2026 00:56:34 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 3 dias (19/12 03:31)
+23/12/2026 00:56:34 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Juguetes, Chupetes, Biberones, Cremas bebe]
+23/12/2026 00:56:34 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+23/12/2026 00:56:34 [INFO   ] 
+23/12/2026 00:56:34 [INFO   ] --- Categoria: Panales ---
+23/12/2026 00:56:36 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+23/12/2026 00:56:37 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:56:37 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 7s
+23/12/2026 00:56:48 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:56:48 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 19s
+23/12/2026 00:57:11 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:57:11 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+23/12/2026 00:57:11 [WARNING]   No se pudo obtener la pagina, saltando categoria
+23/12/2026 00:57:11 [INFO   ] 
+23/12/2026 00:57:11 [INFO   ] --- Categoria: Toallitas ---
+23/12/2026 00:57:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:57:14 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 10s
+23/12/2026 00:57:27 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:57:27 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 17s
+23/12/2026 00:57:47 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:57:47 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+23/12/2026 00:57:47 [WARNING]   No se pudo obtener la pagina, saltando categoria
+23/12/2026 00:57:47 [INFO   ] 
+23/12/2026 00:57:47 [INFO   ] --- Categoria: Cremas bebe ---
+23/12/2026 00:57:51 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+23/12/2026 00:57:51 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 5s
+23/12/2026 00:58:00 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+23/12/2026 00:58:00 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 14s
+23/12/2026 00:58:16 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+23/12/2026 00:58:16 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete | URL: https://www.amazon.es/s?k=crema+bebe+culete
+23/12/2026 00:58:16 [WARNING]   No se pudo obtener la pagina, saltando categoria
+23/12/2026 00:58:16 [INFO   ] 
+23/12/2026 00:58:16 [INFO   ] --- Categoria: Leche en polvo ---
+23/12/2026 00:58:19 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+23/12/2026 00:58:19 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 6s
+23/12/2026 00:58:29 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 None
+23/12/2026 00:58:30 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+23/12/2026 00:58:30 [INFO   ]   No hay productos con descuento en esta categoria
+23/12/2026 00:58:30 [INFO   ] 
+23/12/2026 00:58:30 [INFO   ] --- Categoria: Chupetes ---
+23/12/2026 00:58:30 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 22/12 02:32 (hace 0 dias, faltan ~7 dias)
+23/12/2026 00:58:30 [INFO   ] 
+23/12/2026 00:58:30 [INFO   ] --- Categoria: Biberones ---
+23/12/2026 00:58:34 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 28% para ASIN B0BWFLY8HV
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0BWFNBJ7C
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0BWFMQMV8
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 25% para ASIN B0BWFLPZ5G
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0FN8DZZC6
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B07J2JQP9N
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 42% para ASIN B0BWFJL62B
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 37% para ASIN B0DBZD9NFD
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 7% para ASIN B0CLS3Z9GH
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0BWFLJBNJ
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0CLRQKMKJ
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0BWFLR1Z7
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 23% para ASIN B0BWFMKJVW
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09ZLRC4DX
+23/12/2026 00:58:34 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8BMP5J
+23/12/2026 00:58:34 [INFO   ]   Scraped: 20 productos (15 con oferta, 5 sin descuento)
+23/12/2026 00:58:34 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+23/12/2026 00:58:34 [DEBUG  ]     1. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón de cristal  | 42% dto | 0 vals | 500 ventas
+23/12/2026 00:58:34 [DEBUG  ]     2. [B0DBZD9NFD] Philips avent | 37% dto | 0 vals | 300 ventas
+23/12/2026 00:58:34 [DEBUG  ]     3. [B0BWFLR1Z7] Philips Avent Set de regalo de biberones para reci | 33% dto | 0 vals | 0 ventas
+23/12/2026 00:58:34 [DEBUG  ]     4. [B0BWFLY8HV] Philips Avent Set de regalo para recién nacidos: 4 | 28% dto | 0 vals | 2 ventas
+23/12/2026 00:58:34 [DEBUG  ]     5. [B0BWFMQMV8] Philips Avent Biberón Natural Response: biberón pa | 26% dto | 0 vals | 400 ventas
+23/12/2026 00:58:34 [INFO   ]   ELEGIDO para categoria: PHILIPS Avent Set de regalo de biberón de cri... (42% dto, 0 valoraciones, ASIN: B0BWFJL62B)
+23/12/2026 00:58:34 [INFO   ] 
+23/12/2026 00:58:34 [INFO   ] --- Categoria: Juguetes ---
+23/12/2026 00:58:36 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:58:36 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 8s
+23/12/2026 00:58:47 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0GFPF813D
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0DSG6WGSX
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0GFX13XBM
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09RMKYRYS
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B0DRJWY73C
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09RMZ55DJ
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 53% para ASIN B0D7ZV8WKQ
+23/12/2026 00:58:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 12% para ASIN B0CQZ2V9PX
+23/12/2026 00:58:47 [INFO   ]   Scraped: 20 productos (10 con oferta, 10 sin descuento)
+23/12/2026 00:58:47 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+23/12/2026 00:58:47 [DEBUG  ]     1. [B0D7ZV8WKQ] Fisher-Price Laugh & Learn Perrito, lector de cuen | 53% dto | 0 vals | 0 ventas
+23/12/2026 00:58:47 [DEBUG  ]     2. [B0GFPF813D] VTech-Baby Flamenco risueño Trona y sueño, Juguete | 30% dto | 0 vals | 0 ventas
+23/12/2026 00:58:47 [DEBUG  ]     3. [B0GFX13XBM] Leapfrog VTech - Mimoso mi Osito cariñoso Peluche  | 21% dto | 0 vals | 100 ventas
+23/12/2026 00:58:47 [DEBUG  ]     4. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Pingüino, Jugu | 21% dto | 0 vals | 100 ventas
+23/12/2026 00:58:47 [DEBUG  ]     5. [B0DRJWY73C] VTech-Baby Reproductor Musical Graba Canta y Baila | 15% dto | 0 vals | 0 ventas
+23/12/2026 00:58:47 [INFO   ]   DESCARTADO [ya publicado en <48h] Fisher-Price Laugh & Learn Perrito, lector de... (53% dto, ASIN: B0D7ZV8WKQ)
+23/12/2026 00:58:47 [INFO   ]   ELEGIDO para categoria: VTech-Baby Flamenco risueño Trona y sueño, Ju... (30% dto, 0 valoraciones, ASIN: B0GFPF813D)
+23/12/2026 00:58:47 [INFO   ] 
+23/12/2026 00:58:47 [INFO   ] --- Categoria: Baneras ---
+23/12/2026 00:58:50 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:58:50 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 - Reintentando en 7s
+23/12/2026 00:59:01 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+23/12/2026 00:59:01 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 - Reintentando en 12s
+23/12/2026 00:59:17 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+23/12/2026 00:59:18 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+23/12/2026 00:59:18 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+23/12/2026 00:59:18 [INFO   ]   No hay productos con descuento en esta categoria
+23/12/2026 00:59:18 [INFO   ] 
+23/12/2026 00:59:18 [INFO   ] --- Categoria: Camaras seguridad ---
+23/12/2026 00:59:18 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 17/12 01:40 (hace 5 dias, faltan ~2 dias)
+23/12/2026 00:59:18 [INFO   ] 
+23/12/2026 00:59:18 [INFO   ] --- Categoria: Alimentacion ---
+23/12/2026 00:59:20 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+23/12/2026 00:59:21 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+23/12/2026 00:59:21 [INFO   ]   No hay productos con descuento en esta categoria
+23/12/2026 00:59:21 [INFO   ] 
+23/12/2026 00:59:21 [INFO   ] --- Categoria: Tronas ---
+23/12/2026 00:59:21 [DEBUG  ]   Limite semanal OK: ultima publicacion hace 7 dias (supera los 7 requeridos)
+23/12/2026 00:59:25 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=trona+bebe HTTP/1.1" 200 None
+23/12/2026 00:59:26 [DEBUG  ]   Badge no encontrado; usando descuento calculado 36% para ASIN B0CRZ6KCMR
+23/12/2026 00:59:26 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B0GFF15Q1S
+23/12/2026 00:59:26 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0F24LQS29
+23/12/2026 00:59:26 [INFO   ]   Scraped: 20 productos (2 con oferta, 18 sin descuento)
+23/12/2026 00:59:26 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+23/12/2026 00:59:26 [DEBUG  ]     1. [B0CRZ6KCMR] Bebeconfort Lily Trona, 9-15 kg, Mineral Green | 36% dto | 0 vals | 0 ventas
+23/12/2026 00:59:26 [DEBUG  ]     2. [B0GFF15Q1S] Bebeconfort Timba 2 Trona + Cojín, 110 kg, Beige | 15% dto | 0 vals | 0 ventas
+23/12/2026 00:59:26 [INFO   ]   ELEGIDO para categoria: Bebeconfort Lily Trona, 9-15 kg, Mineral Gree... (36% dto, 0 valoraciones, ASIN: B0CRZ6KCMR)
+23/12/2026 00:59:26 [INFO   ] 
+23/12/2026 00:59:26 [INFO   ] --- Categoria: Vajilla bebe ---
+23/12/2026 00:59:26 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 19/12 03:31 (hace 3 dias, faltan ~4 dias)
+23/12/2026 00:59:26 [INFO   ] 
+23/12/2026 00:59:26 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+23/12/2026 00:59:26 [INFO   ]   1. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón d... | 42% dto | cat: Biberones [cat. reciente]
+23/12/2026 00:59:26 [INFO   ]   2. [B0CRZ6KCMR] Bebeconfort Lily Trona, 9-15 kg, Mineral... | 36% dto | cat: Tronas
+23/12/2026 00:59:26 [INFO   ]   3. [B0GFPF813D] VTech-Baby Flamenco risueño Trona y sueñ... | 30% dto | cat: Juguetes [cat. reciente]
+23/12/2026 00:59:26 [INFO   ] Anti-repeticion: la #1 global (PHILIPS Avent Set de regalo de bibe) fue descartada porque su categoria 'Biberones' aparece en las recientes [Juguetes, Chupetes, Biberones, Cremas bebe]. Se elige la siguiente valida.
+23/12/2026 00:59:26 [INFO   ] 
+23/12/2026 00:59:26 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+23/12/2026 00:59:26 [INFO   ]     Titulo:    Bebeconfort Lily Trona, 9-15 kg, Mineral Green
+23/12/2026 00:59:26 [INFO   ]     Categoria: Tronas | Descuento: 36%
+23/12/2026 00:59:26 [INFO   ]     Precio:    31,60 € (antes: 49,58 €)
+23/12/2026 00:59:26 [INFO   ]     ASIN:      B0CRZ6KCMR | Valoraciones: 0 | Ventas: 0
+23/12/2026 00:59:26 [INFO   ]     URL:       https://www.amazon.es/dp/B0CRZ6KCMR?tag=juegosenoferta-21
+23/12/2026 00:59:26 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/61RzlFb10WL._AC_UL320_.jpg
+23/12/2026 00:59:26 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+23/12/2026 00:59:26 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1166
+23/12/2026 00:59:26 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+23/12/2026 00:59:26 [DEBUG  ] Historial de categorias actualizado: Tronas, Juguetes, Chupetes, Biberones
+23/12/2026 00:59:26 [DEBUG  ] Timestamp de limite semanal actualizado para categoria 'Tronas'
+23/12/2026 00:59:26 [INFO   ] 
+23/12/2026 00:59:26 [INFO   ] ============================================================
+23/12/2026 00:59:26 [INFO   ] FIN - 1 oferta publicada en Telegram
+23/12/2026 00:59:26 [INFO   ] ============================================================
