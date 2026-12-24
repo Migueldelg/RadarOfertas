@@ -164765,3 +164765,158 @@
 23/12/2026 18:34:01 [INFO   ] ============================================================
 23/12/2026 18:34:01 [INFO   ] FIN - 1 oferta publicada en Telegram
 23/12/2026 18:34:01 [INFO   ] ============================================================
+24/12/2026 01:02:54 [INFO   ] ============================================================
+24/12/2026 01:02:54 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+24/12/2026 01:02:54 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 24/12/2026 01:02
+24/12/2026 01:02:54 [INFO   ] ============================================================
+24/12/2026 01:02:54 [INFO   ] Historial cargado: 5 ASINs en ventana de 48h (ignorados 0 expirados)
+24/12/2026 01:02:54 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Biberones, Cremas bebe, Tronas, Juguetes
+24/12/2026 01:02:54 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+24/12/2026 01:02:54 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 6 dias (17/12 01:40)
+24/12/2026 01:02:54 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 1 dias (22/12 02:32)
+24/12/2026 01:02:54 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 1 dias (23/12 00:59)
+24/12/2026 01:02:54 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 4 dias (19/12 03:31)
+24/12/2026 01:02:54 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Biberones, Cremas bebe, Tronas, Juguetes]
+24/12/2026 01:02:54 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+24/12/2026 01:02:54 [INFO   ] 
+24/12/2026 01:02:54 [INFO   ] --- Categoria: Panales ---
+24/12/2026 01:02:56 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+24/12/2026 01:02:57 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:02:57 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 9s
+24/12/2026 01:03:10 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:03:10 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 16s
+24/12/2026 01:03:28 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:03:28 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+24/12/2026 01:03:28 [WARNING]   No se pudo obtener la pagina, saltando categoria
+24/12/2026 01:03:28 [INFO   ] 
+24/12/2026 01:03:28 [INFO   ] --- Categoria: Toallitas ---
+24/12/2026 01:03:32 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:03:32 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 8s
+24/12/2026 01:03:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:03:43 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 17s
+24/12/2026 01:04:04 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+24/12/2026 01:04:04 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+24/12/2026 01:04:04 [WARNING]   No se pudo obtener la pagina, saltando categoria
+24/12/2026 01:04:04 [INFO   ] 
+24/12/2026 01:04:04 [INFO   ] --- Categoria: Cremas bebe ---
+24/12/2026 01:04:06 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+24/12/2026 01:04:06 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 6s
+24/12/2026 01:04:16 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+24/12/2026 01:04:16 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 18s
+24/12/2026 01:04:38 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 200 None
+24/12/2026 01:04:39 [DEBUG  ]   Badge no encontrado; usando descuento calculado 28% para ASIN B09ZFKTSK1
+24/12/2026 01:04:39 [DEBUG  ]   Badge no encontrado; usando descuento calculado 36% para ASIN B0FN48MP5Y
+24/12/2026 01:04:39 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B07H98NP4F
+24/12/2026 01:04:39 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B08PFNR7C6
+24/12/2026 01:04:39 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B0GTMVX127
+24/12/2026 01:04:39 [INFO   ]   Scraped: 20 productos (5 con oferta, 15 sin descuento)
+24/12/2026 01:04:39 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+24/12/2026 01:04:39 [DEBUG  ]     1. [B0FN48MP5Y] Weleda Baby Derma - Crema Pañal Malva Blanca, Piel | 36% dto | 0 vals | 0 ventas
+24/12/2026 01:04:39 [DEBUG  ]     2. [B09ZFKTSK1] Bepanthol Pomada Protectora Bebé 2x100 g | 28% dto | 0 vals | 0 ventas
+24/12/2026 01:04:39 [DEBUG  ]     3. [B08PFNR7C6] Mitosyl Pomada Protectora, irritaciones de pañal,  | 21% dto | 0 vals | 0 ventas
+24/12/2026 01:04:39 [DEBUG  ]     4. [B0GTMVX127] Suavinex, CICA Bálsamo Pro-Reparación, Crema Repar | 15% dto | 0 vals | 0 ventas [MARCA PRIO]
+24/12/2026 01:04:39 [DEBUG  ]     5. [B07H98NP4F] Suavinex, Pomada Intensiva Pañal Bebé, Crema con Ó | 9% dto | 0 vals | 0 ventas [MARCA PRIO]
+24/12/2026 01:04:39 [INFO   ]   DESCARTADO [ya publicado en <48h] Weleda Baby Derma - Crema Pañal Malva Blanca,... (36% dto, ASIN: B0FN48MP5Y)
+24/12/2026 01:04:39 [INFO   ]   ELEGIDO para categoria: Bepanthol Pomada Protectora Bebé 2x100 g... (28% dto, 0 valoraciones, ASIN: B09ZFKTSK1)
+24/12/2026 01:04:39 [INFO   ] 
+24/12/2026 01:04:39 [INFO   ] --- Categoria: Leche en polvo ---
+24/12/2026 01:04:41 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 200 None
+24/12/2026 01:04:42 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+24/12/2026 01:04:42 [INFO   ]   No hay productos con descuento en esta categoria
+24/12/2026 01:04:42 [INFO   ] 
+24/12/2026 01:04:42 [INFO   ] --- Categoria: Chupetes ---
+24/12/2026 01:04:42 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 22/12 02:32 (hace 1 dias, faltan ~6 dias)
+24/12/2026 01:04:42 [INFO   ] 
+24/12/2026 01:04:42 [INFO   ] --- Categoria: Biberones ---
+24/12/2026 01:04:46 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 27% para ASIN B0BWFLY8HV
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0BWFNBJ7C
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0BWFMQMV8
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0FN8DZZC6
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 5% para ASIN B0CLRSBQ64
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B0BWFLPZ5G
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 7% para ASIN B0CLS3Z9GH
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0CLRQKMKJ
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B07J2JQP9N
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 42% para ASIN B0BWFJL62B
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B0BWFLJBNJ
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0D45P95D7
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 22% para ASIN B0BWFMKJVW
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0BWFLR1Z7
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0CLRT7NT3
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8BMP5J
+24/12/2026 01:04:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0DBZD9NFD
+24/12/2026 01:04:47 [INFO   ]   Scraped: 20 productos (17 con oferta, 3 sin descuento)
+24/12/2026 01:04:47 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+24/12/2026 01:04:47 [DEBUG  ]     1. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón de cristal  | 42% dto | 0 vals | 400 ventas
+24/12/2026 01:04:47 [DEBUG  ]     2. [B0BWFLR1Z7] Philips Avent Set de regalo de biberones para reci | 33% dto | 0 vals | 0 ventas
+24/12/2026 01:04:47 [DEBUG  ]     3. [B0BWFLY8HV] Philips Avent Set de regalo para recién nacidos: 4 | 27% dto | 0 vals | 2 ventas
+24/12/2026 01:04:47 [DEBUG  ]     4. [B0BWFMQMV8] Philips Avent Biberón Natural Response: biberón pa | 26% dto | 0 vals | 400 ventas
+24/12/2026 01:04:47 [DEBUG  ]     5. [B0BWFLPZ5G] Philips Avent Set de regalo de biberones para reci | 24% dto | 0 vals | 100 ventas
+24/12/2026 01:04:47 [INFO   ]   DESCARTADO [ya publicado en <48h] PHILIPS Avent Set de regalo de biberón de cri... (42% dto, ASIN: B0BWFJL62B)
+24/12/2026 01:04:47 [INFO   ]   ELEGIDO para categoria: Philips Avent Set de regalo de biberones para... (33% dto, 0 valoraciones, ASIN: B0BWFLR1Z7)
+24/12/2026 01:04:47 [INFO   ] 
+24/12/2026 01:04:47 [INFO   ] --- Categoria: Juguetes ---
+24/12/2026 01:04:50 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 30% para ASIN B0GFPF813D
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 40% para ASIN B000JVVTCI
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09RMKYRYS
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0GFX13XBM
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0DRJWY73C
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0C2Z7MHJK
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09RMZ55DJ
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 13% para ASIN B0DSG78BWK
+24/12/2026 01:04:50 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0DSG6WGSX
+24/12/2026 01:04:50 [INFO   ]   Scraped: 20 productos (11 con oferta, 9 sin descuento)
+24/12/2026 01:04:50 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+24/12/2026 01:04:50 [DEBUG  ]     1. [B000JVVTCI] Nuby IcyBite Llaves Mordedor de Dentición con Gel  | 40% dto | 0 vals | 0 ventas
+24/12/2026 01:04:50 [DEBUG  ]     2. [B0GFPF813D] VTech-Baby Flamenco risueño Trona y sueño, Juguete | 30% dto | 0 vals | 0 ventas
+24/12/2026 01:04:50 [DEBUG  ]     3. [B0C2Z7MHJK] Chicco Sonajero Mono, con Suave mordedor para dent | 26% dto | 0 vals | 0 ventas
+24/12/2026 01:04:50 [DEBUG  ]     4. [B0GFX13XBM] Leapfrog VTech - Mimoso mi Osito cariñoso Peluche  | 21% dto | 0 vals | 100 ventas
+24/12/2026 01:04:50 [DEBUG  ]     5. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Pingüino, Jugu | 18% dto | 0 vals | 100 ventas
+24/12/2026 01:04:50 [INFO   ]   DESCARTADO [titulo similar a reciente] Nuby IcyBite Llaves Mordedor de Dentición con... (40% dto)
+24/12/2026 01:04:50 [INFO   ]   ELEGIDO para categoria: VTech-Baby Flamenco risueño Trona y sueño, Ju... (30% dto, 0 valoraciones, ASIN: B0GFPF813D)
+24/12/2026 01:04:50 [INFO   ] 
+24/12/2026 01:04:50 [INFO   ] --- Categoria: Baneras ---
+24/12/2026 01:04:55 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+24/12/2026 01:04:55 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+24/12/2026 01:04:55 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+24/12/2026 01:04:55 [INFO   ]   No hay productos con descuento en esta categoria
+24/12/2026 01:04:55 [INFO   ] 
+24/12/2026 01:04:55 [INFO   ] --- Categoria: Camaras seguridad ---
+24/12/2026 01:04:55 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 17/12 01:40 (hace 6 dias, faltan ~1 dias)
+24/12/2026 01:04:55 [INFO   ] 
+24/12/2026 01:04:55 [INFO   ] --- Categoria: Alimentacion ---
+24/12/2026 01:04:59 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+24/12/2026 01:05:00 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+24/12/2026 01:05:00 [INFO   ]   No hay productos con descuento en esta categoria
+24/12/2026 01:05:00 [INFO   ] 
+24/12/2026 01:05:00 [INFO   ] --- Categoria: Tronas ---
+24/12/2026 01:05:00 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 23/12 00:59 (hace 1 dias, faltan ~6 dias)
+24/12/2026 01:05:00 [INFO   ] 
+24/12/2026 01:05:00 [INFO   ] --- Categoria: Vajilla bebe ---
+24/12/2026 01:05:00 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 19/12 03:31 (hace 4 dias, faltan ~3 dias)
+24/12/2026 01:05:00 [INFO   ] 
+24/12/2026 01:05:00 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+24/12/2026 01:05:00 [INFO   ]   1. [B0BWFLR1Z7] Philips Avent Set de regalo de biberones... | 33% dto | cat: Biberones [cat. reciente]
+24/12/2026 01:05:00 [INFO   ]   2. [B0GFPF813D] VTech-Baby Flamenco risueño Trona y sueñ... | 30% dto | cat: Juguetes [cat. reciente]
+24/12/2026 01:05:00 [INFO   ]   3. [B09ZFKTSK1] Bepanthol Pomada Protectora Bebé 2x100 g... | 28% dto | cat: Cremas bebe [cat. reciente]
+24/12/2026 01:05:00 [INFO   ] Todas las categorias candidatas estan en el historial reciente [Biberones, Cremas bebe, Tronas, Juguetes], publicando la mejor disponible igualmente
+24/12/2026 01:05:00 [INFO   ] 
+24/12/2026 01:05:00 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+24/12/2026 01:05:00 [INFO   ]     Titulo:    Philips Avent Set de regalo de biberones para recién nacidos: 4 biberones, 2 tetinas de repuesto, ch...
+24/12/2026 01:05:00 [INFO   ]     Categoria: Biberones | Descuento: 33%
+24/12/2026 01:05:00 [INFO   ]     Precio:    33,05 € (antes: 49,58 €)
+24/12/2026 01:05:00 [INFO   ]     ASIN:      B0BWFLR1Z7 | Valoraciones: 0 | Ventas: 0
+24/12/2026 01:05:00 [INFO   ]     URL:       https://www.amazon.es/dp/B0BWFLR1Z7?tag=juegosenoferta-21
+24/12/2026 01:05:00 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/71I6ShMlOxL._AC_UL320_.jpg
+24/12/2026 01:05:00 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+24/12/2026 01:05:00 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1234
+24/12/2026 01:05:00 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+24/12/2026 01:05:00 [DEBUG  ] Historial de categorias actualizado: Biberones, Biberones, Cremas bebe, Tronas
+24/12/2026 01:05:00 [INFO   ] 
+24/12/2026 01:05:00 [INFO   ] ============================================================
+24/12/2026 01:05:00 [INFO   ] FIN - 1 oferta publicada en Telegram
+24/12/2026 01:05:00 [INFO   ] ============================================================
