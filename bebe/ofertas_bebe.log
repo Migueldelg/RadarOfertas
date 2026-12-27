@@ -165924,3 +165924,138 @@
 26/12/2026 21:21:19 [INFO   ] ============================================================
 26/12/2026 21:21:19 [INFO   ] FIN - 1 oferta publicada en Telegram
 26/12/2026 21:21:19 [INFO   ] ============================================================
+27/12/2026 03:51:18 [INFO   ] ============================================================
+27/12/2026 03:51:18 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+27/12/2026 03:51:18 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 27/12/2026 03:51
+27/12/2026 03:51:18 [INFO   ] ============================================================
+27/12/2026 03:51:18 [INFO   ] Historial cargado: 4 ASINs en ventana de 48h (ignorados 0 expirados)
+27/12/2026 03:51:18 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Vajilla bebe, Cremas bebe, Panales, Camaras seguridad
+27/12/2026 03:51:18 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+27/12/2026 03:51:18 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 1 dias (25/12 09:47)
+27/12/2026 03:51:18 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 5 dias (22/12 02:32)
+27/12/2026 03:51:18 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 4 dias (23/12 00:59)
+27/12/2026 03:51:18 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 0 dias (26/12 21:21)
+27/12/2026 03:51:18 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Vajilla bebe, Cremas bebe, Panales, Camaras seguridad]
+27/12/2026 03:51:18 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+27/12/2026 03:51:18 [INFO   ] 
+27/12/2026 03:51:18 [INFO   ] --- Categoria: Panales ---
+27/12/2026 03:51:21 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+27/12/2026 03:51:21 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:51:21 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 5s
+27/12/2026 03:51:30 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:51:30 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 17s
+27/12/2026 03:51:51 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:51:51 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+27/12/2026 03:51:51 [WARNING]   No se pudo obtener la pagina, saltando categoria
+27/12/2026 03:51:51 [INFO   ] 
+27/12/2026 03:51:51 [INFO   ] --- Categoria: Toallitas ---
+27/12/2026 03:51:54 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:51:54 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 10s
+27/12/2026 03:52:07 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:52:07 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 20s
+27/12/2026 03:52:31 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:52:31 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+27/12/2026 03:52:31 [WARNING]   No se pudo obtener la pagina, saltando categoria
+27/12/2026 03:52:31 [INFO   ] 
+27/12/2026 03:52:31 [INFO   ] --- Categoria: Cremas bebe ---
+27/12/2026 03:52:33 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+27/12/2026 03:52:33 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 8s
+27/12/2026 03:52:45 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+27/12/2026 03:52:46 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 14s
+27/12/2026 03:53:03 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+27/12/2026 03:53:03 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete | URL: https://www.amazon.es/s?k=crema+bebe+culete
+27/12/2026 03:53:03 [WARNING]   No se pudo obtener la pagina, saltando categoria
+27/12/2026 03:53:03 [INFO   ] 
+27/12/2026 03:53:03 [INFO   ] --- Categoria: Leche en polvo ---
+27/12/2026 03:53:07 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+27/12/2026 03:53:07 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 8s
+27/12/2026 03:53:17 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+27/12/2026 03:53:17 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 20s
+27/12/2026 03:53:39 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+27/12/2026 03:53:39 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe | URL: https://www.amazon.es/s?k=leche+en+polvo+bebe
+27/12/2026 03:53:39 [WARNING]   No se pudo obtener la pagina, saltando categoria
+27/12/2026 03:53:39 [INFO   ] 
+27/12/2026 03:53:39 [INFO   ] --- Categoria: Chupetes ---
+27/12/2026 03:53:39 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 22/12 02:32 (hace 5 dias, faltan ~2 dias)
+27/12/2026 03:53:39 [INFO   ] 
+27/12/2026 03:53:39 [INFO   ] --- Categoria: Biberones ---
+27/12/2026 03:53:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:53:43 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 6s
+27/12/2026 03:53:52 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:53:52 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 18s
+27/12/2026 03:54:13 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:54:13 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031
+27/12/2026 03:54:13 [WARNING]   No se pudo obtener la pagina, saltando categoria
+27/12/2026 03:54:13 [INFO   ] 
+27/12/2026 03:54:13 [INFO   ] --- Categoria: Juguetes ---
+27/12/2026 03:54:17 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:54:17 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 7s
+27/12/2026 03:54:27 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+27/12/2026 03:54:27 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 12s
+27/12/2026 03:54:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0DRJWY73C
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPF813D
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09RMKYRYS
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0DSG6WGSX
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B09F3KH6MK
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09RMZ55DJ
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0DSG78BWK
+27/12/2026 03:54:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPH3L3R
+27/12/2026 03:54:44 [INFO   ]   Scraped: 20 productos (10 con oferta, 10 sin descuento)
+27/12/2026 03:54:44 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+27/12/2026 03:54:44 [DEBUG  ]     1. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Pingüino, Jugu | 18% dto | 0 vals | 100 ventas
+27/12/2026 03:54:44 [DEBUG  ]     2. [B0DSG78BWK] VTech-Baby Caracol Col Col Música y Animales, Jugu | 16% dto | 0 vals | 100 ventas
+27/12/2026 03:54:44 [DEBUG  ]     3. [B0DRJWY73C] VTech-Baby Reproductor Musical Graba Canta y Baila | 14% dto | 0 vals | 0 ventas
+27/12/2026 03:54:44 [DEBUG  ]     4. [B09F3KH6MK] Fehn Juguete de actividades Pulpo – Para colgar | 11% dto | 0 vals | 0 ventas
+27/12/2026 03:54:44 [DEBUG  ]     5. [B08THWFY5T] VTech-Baby Volante Descubrimientos. Sonajero activ | 11% dto | 0 vals | 100 ventas
+27/12/2026 03:54:44 [INFO   ]   ELEGIDO para categoria: VTech-Baby Iglú Proyector Peluchito Pingüino,... (18% dto, 0 valoraciones, ASIN: B0DSG6WGSX)
+27/12/2026 03:54:44 [INFO   ] 
+27/12/2026 03:54:44 [INFO   ] --- Categoria: Baneras ---
+27/12/2026 03:54:46 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+27/12/2026 03:54:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0B9HQDZ6H
+27/12/2026 03:54:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+27/12/2026 03:54:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0HKDV3BCT
+27/12/2026 03:54:47 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0G441DD61
+27/12/2026 03:54:47 [INFO   ]   Scraped: 20 productos (3 con oferta, 17 sin descuento)
+27/12/2026 03:54:47 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+27/12/2026 03:54:47 [DEBUG  ]     1. [B0HKDV3BCT] Maxi-Cosi Indigo Bañera Bebé Plegable, 0-4 Años, E | 11% dto | 0 vals | 0 ventas
+27/12/2026 03:54:47 [DEBUG  ]     2. [B0G441DD61] Maxi-Cosi Indigo Bañera Bébé Plegable, 0-4 Años, M | 11% dto | 0 vals | 0 ventas
+27/12/2026 03:54:47 [DEBUG  ]     3. [B0B9HQDZ6H] Bañera Plegable Bebé Con Asiento De Baño Antidesli | 9% dto | 0 vals | 100 ventas
+27/12/2026 03:54:47 [INFO   ]   ELEGIDO para categoria: Maxi-Cosi Indigo Bañera Bebé Plegable, 0-4 Añ... (11% dto, 0 valoraciones, ASIN: B0HKDV3BCT)
+27/12/2026 03:54:47 [INFO   ] 
+27/12/2026 03:54:47 [INFO   ] --- Categoria: Camaras seguridad ---
+27/12/2026 03:54:47 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 25/12 09:47 (hace 1 dias, faltan ~6 dias)
+27/12/2026 03:54:47 [INFO   ] 
+27/12/2026 03:54:47 [INFO   ] --- Categoria: Alimentacion ---
+27/12/2026 03:54:49 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+27/12/2026 03:54:50 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+27/12/2026 03:54:50 [INFO   ]   No hay productos con descuento en esta categoria
+27/12/2026 03:54:50 [INFO   ] 
+27/12/2026 03:54:50 [INFO   ] --- Categoria: Tronas ---
+27/12/2026 03:54:50 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 23/12 00:59 (hace 4 dias, faltan ~3 dias)
+27/12/2026 03:54:50 [INFO   ] 
+27/12/2026 03:54:50 [INFO   ] --- Categoria: Vajilla bebe ---
+27/12/2026 03:54:50 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 26/12 21:21 (hace 0 dias, faltan ~7 dias)
+27/12/2026 03:54:50 [INFO   ] 
+27/12/2026 03:54:50 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+27/12/2026 03:54:50 [INFO   ]   1. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Ping... | 18% dto | cat: Juguetes
+27/12/2026 03:54:50 [INFO   ]   2. [B0HKDV3BCT] Maxi-Cosi Indigo Bañera Bebé Plegable, 0... | 11% dto | cat: Baneras
+27/12/2026 03:54:50 [INFO   ] 
+27/12/2026 03:54:50 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+27/12/2026 03:54:50 [INFO   ]     Titulo:    VTech-Baby Iglú Proyector Peluchito Pingüino, Juguete bebés recién Nacidos, Proyector Musical con Lu...
+27/12/2026 03:54:50 [INFO   ]     Categoria: Juguetes | Descuento: 18%
+27/12/2026 03:54:50 [INFO   ]     Precio:    23,13 € (antes: 28,09 €)
+27/12/2026 03:54:50 [INFO   ]     ASIN:      B0DSG6WGSX | Valoraciones: 0 | Ventas: 100
+27/12/2026 03:54:50 [INFO   ]     URL:       https://www.amazon.es/dp/B0DSG6WGSX?tag=juegosenoferta-21
+27/12/2026 03:54:50 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/71xQYzZLqgL._AC_UL320_.jpg
+27/12/2026 03:54:50 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+27/12/2026 03:54:51 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1248
+27/12/2026 03:54:51 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+27/12/2026 03:54:51 [DEBUG  ] Historial de categorias actualizado: Juguetes, Vajilla bebe, Cremas bebe, Panales
+27/12/2026 03:54:51 [DEBUG  ] Titulo guardado en anti-similitud (total: 4)
+27/12/2026 03:54:51 [INFO   ] 
+27/12/2026 03:54:51 [INFO   ] ============================================================
+27/12/2026 03:54:51 [INFO   ] FIN - 1 oferta publicada en Telegram
+27/12/2026 03:54:51 [INFO   ] ============================================================
