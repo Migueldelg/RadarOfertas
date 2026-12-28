@@ -166325,3 +166325,157 @@
 27/12/2026 19:22:01 [INFO   ] ============================================================
 27/12/2026 19:22:01 [INFO   ] FIN - 1 oferta publicada en Telegram
 27/12/2026 19:22:01 [INFO   ] ============================================================
+28/12/2026 00:29:11 [INFO   ] ============================================================
+28/12/2026 00:29:11 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+28/12/2026 00:29:11 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 28/12/2026 00:29
+28/12/2026 00:29:11 [INFO   ] ============================================================
+28/12/2026 00:29:11 [INFO   ] Historial cargado: 5 ASINs en ventana de 48h (ignorados 0 expirados)
+28/12/2026 00:29:11 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Biberones, Juguetes, Vajilla bebe, Cremas bebe
+28/12/2026 00:29:11 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+28/12/2026 00:29:11 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 2 dias (25/12 09:47)
+28/12/2026 00:29:11 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 5 dias (22/12 02:32)
+28/12/2026 00:29:11 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 4 dias (23/12 00:59)
+28/12/2026 00:29:11 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 1 dias (26/12 21:21)
+28/12/2026 00:29:11 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Biberones, Juguetes, Vajilla bebe, Cremas bebe]
+28/12/2026 00:29:11 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+28/12/2026 00:29:11 [INFO   ] 
+28/12/2026 00:29:11 [INFO   ] --- Categoria: Panales ---
+28/12/2026 00:29:13 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+28/12/2026 00:29:13 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:29:13 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 10s
+28/12/2026 00:29:26 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:29:26 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 11s
+28/12/2026 00:29:40 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:29:40 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+28/12/2026 00:29:40 [WARNING]   No se pudo obtener la pagina, saltando categoria
+28/12/2026 00:29:40 [INFO   ] 
+28/12/2026 00:29:40 [INFO   ] --- Categoria: Toallitas ---
+28/12/2026 00:29:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:29:43 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 8s
+28/12/2026 00:29:54 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:29:54 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 18s
+28/12/2026 00:30:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:30:14 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+28/12/2026 00:30:14 [WARNING]   No se pudo obtener la pagina, saltando categoria
+28/12/2026 00:30:14 [INFO   ] 
+28/12/2026 00:30:14 [INFO   ] --- Categoria: Cremas bebe ---
+28/12/2026 00:30:18 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+28/12/2026 00:30:18 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 10s
+28/12/2026 00:30:31 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+28/12/2026 00:30:31 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 18s
+28/12/2026 00:30:53 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+28/12/2026 00:30:53 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete | URL: https://www.amazon.es/s?k=crema+bebe+culete
+28/12/2026 00:30:53 [WARNING]   No se pudo obtener la pagina, saltando categoria
+28/12/2026 00:30:53 [INFO   ] 
+28/12/2026 00:30:53 [INFO   ] --- Categoria: Leche en polvo ---
+28/12/2026 00:30:56 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+28/12/2026 00:30:56 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 8s
+28/12/2026 00:31:07 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+28/12/2026 00:31:07 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 19s
+28/12/2026 00:31:29 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+28/12/2026 00:31:29 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe | URL: https://www.amazon.es/s?k=leche+en+polvo+bebe
+28/12/2026 00:31:29 [WARNING]   No se pudo obtener la pagina, saltando categoria
+28/12/2026 00:31:29 [INFO   ] 
+28/12/2026 00:31:29 [INFO   ] --- Categoria: Chupetes ---
+28/12/2026 00:31:29 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 22/12 02:32 (hace 5 dias, faltan ~2 dias)
+28/12/2026 00:31:29 [INFO   ] 
+28/12/2026 00:31:29 [INFO   ] --- Categoria: Biberones ---
+28/12/2026 00:31:33 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+28/12/2026 00:31:33 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 6s
+28/12/2026 00:31:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 23% para ASIN B0BWFLY8HV
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0BWFNBJ7C
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 5% para ASIN B0CLRSBQ64
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0BWFLR1Z7
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 26% para ASIN B0BWFMQMV8
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8DZZC6
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 24% para ASIN B07J2JQP9N
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0D45P95D7
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0BWFMKJVW
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 21% para ASIN B0BWFLPZ5G
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0CLRQKMKJ
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 42% para ASIN B0BWFJL62B
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0BWFLJBNJ
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 17% para ASIN B0D45P2BPW
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 20% para ASIN B0FN8BMP5J
+28/12/2026 00:31:44 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0DBZD9NFD
+28/12/2026 00:31:44 [INFO   ]   Scraped: 20 productos (16 con oferta, 4 sin descuento)
+28/12/2026 00:31:44 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+28/12/2026 00:31:44 [DEBUG  ]     1. [B0BWFJL62B] PHILIPS Avent Set de regalo de biberón de cristal  | 42% dto | 0 vals | 400 ventas
+28/12/2026 00:31:44 [DEBUG  ]     2. [B0BWFLR1Z7] Philips Avent Set de regalo de biberones para reci | 33% dto | 0 vals | 0 ventas
+28/12/2026 00:31:44 [DEBUG  ]     3. [B0BWFMQMV8] Philips Avent Biberón Natural Response: biberón pa | 26% dto | 0 vals | 300 ventas
+28/12/2026 00:31:44 [DEBUG  ]     4. [B07J2JQP9N] Suavinex, Biberón Anticólico Zero Zero, Tetina de  | 24% dto | 0 vals | 0 ventas [MARCA PRIO]
+28/12/2026 00:31:44 [DEBUG  ]     5. [B0BWFLY8HV] Philips Avent Set de regalo para recién nacidos: 4 | 23% dto | 0 vals | 1 ventas
+28/12/2026 00:31:44 [INFO   ]   DESCARTADO [ya publicado en <48h] PHILIPS Avent Set de regalo de biberón de cri... (42% dto, ASIN: B0BWFJL62B)
+28/12/2026 00:31:44 [INFO   ]   ELEGIDO para categoria: Philips Avent Set de regalo de biberones para... (33% dto, 0 valoraciones, ASIN: B0BWFLR1Z7)
+28/12/2026 00:31:44 [INFO   ] 
+28/12/2026 00:31:44 [INFO   ] --- Categoria: Juguetes ---
+28/12/2026 00:31:47 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 40% para ASIN B000JVVTCI
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0DRJWY73C
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B09F3KH6MK
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09RMKYRYS
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPF813D
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0C2Z7MHJK
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0DSG78BWK
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B09RMZ55DJ
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPH3L3R
+28/12/2026 00:31:48 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0DSG6WGSX
+28/12/2026 00:31:48 [INFO   ]   Scraped: 20 productos (12 con oferta, 8 sin descuento)
+28/12/2026 00:31:48 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+28/12/2026 00:31:48 [DEBUG  ]     1. [B000JVVTCI] Nuby IcyBite Llaves Mordedor de Dentición con Gel  | 40% dto | 0 vals | 0 ventas
+28/12/2026 00:31:48 [DEBUG  ]     2. [B0C2Z7MHJK] Chicco Sonajero Mono, con Suave mordedor para dent | 33% dto | 0 vals | 0 ventas
+28/12/2026 00:31:48 [DEBUG  ]     3. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Pingüino, Jugu | 18% dto | 0 vals | 100 ventas
+28/12/2026 00:31:48 [DEBUG  ]     4. [B09F3KH6MK] Fehn Juguete de actividades Pulpo – Para colgar | 16% dto | 0 vals | 0 ventas
+28/12/2026 00:31:48 [DEBUG  ]     5. [B0DSG78BWK] VTech-Baby Caracol Col Col Música y Animales, Jugu | 16% dto | 0 vals | 100 ventas
+28/12/2026 00:31:48 [INFO   ]   DESCARTADO [titulo similar a reciente] Nuby IcyBite Llaves Mordedor de Dentición con... (40% dto)
+28/12/2026 00:31:48 [INFO   ]   ELEGIDO para categoria: Chicco Sonajero Mono, con Suave mordedor para... (33% dto, 0 valoraciones, ASIN: B0C2Z7MHJK)
+28/12/2026 00:31:48 [INFO   ] 
+28/12/2026 00:31:48 [INFO   ] --- Categoria: Baneras ---
+28/12/2026 00:31:52 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+28/12/2026 00:31:52 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0B9HQDZ6H
+28/12/2026 00:31:52 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+28/12/2026 00:31:52 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0G441DD61
+28/12/2026 00:31:52 [INFO   ]   Scraped: 20 productos (2 con oferta, 18 sin descuento)
+28/12/2026 00:31:52 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+28/12/2026 00:31:52 [DEBUG  ]     1. [B0G441DD61] Maxi-Cosi Indigo Bañera Bébé Plegable, 0-4 Años, M | 11% dto | 0 vals | 0 ventas
+28/12/2026 00:31:52 [DEBUG  ]     2. [B0B9HQDZ6H] Bañera Plegable Bebé Con Asiento De Baño Antidesli | 9% dto | 0 vals | 100 ventas
+28/12/2026 00:31:52 [INFO   ]   ELEGIDO para categoria: Maxi-Cosi Indigo Bañera Bébé Plegable, 0-4 Añ... (11% dto, 0 valoraciones, ASIN: B0G441DD61)
+28/12/2026 00:31:52 [INFO   ] 
+28/12/2026 00:31:52 [INFO   ] --- Categoria: Camaras seguridad ---
+28/12/2026 00:31:52 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 25/12 09:47 (hace 2 dias, faltan ~5 dias)
+28/12/2026 00:31:52 [INFO   ] 
+28/12/2026 00:31:52 [INFO   ] --- Categoria: Alimentacion ---
+28/12/2026 00:31:55 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+28/12/2026 00:31:56 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+28/12/2026 00:31:56 [INFO   ]   No hay productos con descuento en esta categoria
+28/12/2026 00:31:56 [INFO   ] 
+28/12/2026 00:31:56 [INFO   ] --- Categoria: Tronas ---
+28/12/2026 00:31:56 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 23/12 00:59 (hace 4 dias, faltan ~3 dias)
+28/12/2026 00:31:56 [INFO   ] 
+28/12/2026 00:31:56 [INFO   ] --- Categoria: Vajilla bebe ---
+28/12/2026 00:31:56 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 26/12 21:21 (hace 1 dias, faltan ~6 dias)
+28/12/2026 00:31:56 [INFO   ] 
+28/12/2026 00:31:56 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+28/12/2026 00:31:56 [INFO   ]   1. [B0BWFLR1Z7] Philips Avent Set de regalo de biberones... | 33% dto | cat: Biberones [cat. reciente]
+28/12/2026 00:31:56 [INFO   ]   2. [B0C2Z7MHJK] Chicco Sonajero Mono, con Suave mordedor... | 33% dto | cat: Juguetes [cat. reciente]
+28/12/2026 00:31:56 [INFO   ]   3. [B0G441DD61] Maxi-Cosi Indigo Bañera Bébé Plegable, 0... | 11% dto | cat: Baneras
+28/12/2026 00:31:56 [INFO   ] Anti-repeticion: la #1 global (Philips Avent Set de regalo de bibe) fue descartada porque su categoria 'Biberones' aparece en las recientes [Biberones, Juguetes, Vajilla bebe, Cremas bebe]. Se elige la siguiente valida.
+28/12/2026 00:31:56 [INFO   ] 
+28/12/2026 00:31:56 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+28/12/2026 00:31:56 [INFO   ]     Titulo:    Maxi-Cosi Indigo Bañera Bébé Plegable, 0-4 Años, Muted Terra
+28/12/2026 00:31:56 [INFO   ]     Categoria: Baneras | Descuento: 11%
+28/12/2026 00:31:56 [INFO   ]     Precio:    47,74 € (antes: 53,71 €)
+28/12/2026 00:31:56 [INFO   ]     ASIN:      B0G441DD61 | Valoraciones: 0 | Ventas: 0
+28/12/2026 00:31:56 [INFO   ]     URL:       https://www.amazon.es/dp/B0G441DD61?tag=juegosenoferta-21
+28/12/2026 00:31:56 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/51WeH75HEmL._AC_UL320_.jpg
+28/12/2026 00:31:56 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+28/12/2026 00:31:57 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1201
+28/12/2026 00:31:57 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+28/12/2026 00:31:57 [DEBUG  ] Historial de categorias actualizado: Baneras, Biberones, Juguetes, Vajilla bebe
+28/12/2026 00:31:57 [INFO   ] 
+28/12/2026 00:31:57 [INFO   ] ============================================================
+28/12/2026 00:31:57 [INFO   ] FIN - 1 oferta publicada en Telegram
+28/12/2026 00:31:57 [INFO   ] ============================================================
