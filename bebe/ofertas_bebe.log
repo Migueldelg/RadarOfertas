@@ -167070,3 +167070,152 @@
 29/12/2026 21:45:01 [INFO   ] ============================================================
 29/12/2026 21:45:01 [INFO   ] RESULTADO: No hay ofertas nuevas para publicar en este ciclo
 29/12/2026 21:45:01 [INFO   ] ============================================================
+30/12/2026 04:34:14 [INFO   ] ============================================================
+30/12/2026 04:34:14 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+30/12/2026 04:34:14 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 30/12/2026 04:34
+30/12/2026 04:34:14 [INFO   ] ============================================================
+30/12/2026 04:34:14 [INFO   ] Historial cargado: 2 ASINs en ventana de 48h (ignorados 2 expirados)
+30/12/2026 04:34:14 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Toallitas, Chupetes, Baneras, Biberones
+30/12/2026 04:34:14 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+30/12/2026 04:34:14 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 4 dias (25/12 09:47)
+30/12/2026 04:34:14 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 0 dias (29/12 05:38)
+30/12/2026 04:34:14 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 7 dias (23/12 00:59)
+30/12/2026 04:34:14 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 3 dias (26/12 21:21)
+30/12/2026 04:34:14 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Toallitas, Chupetes, Baneras, Biberones]
+30/12/2026 04:34:14 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+30/12/2026 04:34:14 [INFO   ] 
+30/12/2026 04:34:14 [INFO   ] --- Categoria: Panales ---
+30/12/2026 04:34:16 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+30/12/2026 04:34:16 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:34:16 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 7s
+30/12/2026 04:34:25 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:34:25 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 15s
+30/12/2026 04:34:43 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:34:43 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+30/12/2026 04:34:43 [WARNING]   No se pudo obtener la pagina, saltando categoria
+30/12/2026 04:34:43 [INFO   ] 
+30/12/2026 04:34:43 [INFO   ] --- Categoria: Toallitas ---
+30/12/2026 04:34:46 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:34:46 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 8s
+30/12/2026 04:34:56 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:34:56 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 14s
+30/12/2026 04:35:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:35:14 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+30/12/2026 04:35:14 [WARNING]   No se pudo obtener la pagina, saltando categoria
+30/12/2026 04:35:14 [INFO   ] 
+30/12/2026 04:35:14 [INFO   ] --- Categoria: Cremas bebe ---
+30/12/2026 04:35:16 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+30/12/2026 04:35:16 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 9s
+30/12/2026 04:35:28 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+30/12/2026 04:35:28 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 11s
+30/12/2026 04:35:41 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+30/12/2026 04:35:41 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete | URL: https://www.amazon.es/s?k=crema+bebe+culete
+30/12/2026 04:35:41 [WARNING]   No se pudo obtener la pagina, saltando categoria
+30/12/2026 04:35:41 [INFO   ] 
+30/12/2026 04:35:41 [INFO   ] --- Categoria: Leche en polvo ---
+30/12/2026 04:35:44 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+30/12/2026 04:35:44 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 7s
+30/12/2026 04:35:54 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+30/12/2026 04:35:54 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 17s
+30/12/2026 04:36:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+30/12/2026 04:36:14 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe | URL: https://www.amazon.es/s?k=leche+en+polvo+bebe
+30/12/2026 04:36:14 [WARNING]   No se pudo obtener la pagina, saltando categoria
+30/12/2026 04:36:14 [INFO   ] 
+30/12/2026 04:36:14 [INFO   ] --- Categoria: Chupetes ---
+30/12/2026 04:36:14 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 29/12 05:38 (hace 0 dias, faltan ~7 dias)
+30/12/2026 04:36:14 [INFO   ] 
+30/12/2026 04:36:14 [INFO   ] --- Categoria: Biberones ---
+30/12/2026 04:36:18 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:36:18 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 6s
+30/12/2026 04:36:26 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:36:26 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 18s
+30/12/2026 04:36:47 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:36:47 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031
+30/12/2026 04:36:47 [WARNING]   No se pudo obtener la pagina, saltando categoria
+30/12/2026 04:36:47 [INFO   ] 
+30/12/2026 04:36:47 [INFO   ] --- Categoria: Juguetes ---
+30/12/2026 04:36:49 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+30/12/2026 04:36:49 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 9s
+30/12/2026 04:37:01 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0G3X2LT9H
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B08THWFY5T
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0C2Z7MHJK
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 14% para ASIN B0DRJWY73C
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPH3L3R
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 18% para ASIN B0DSG6WGSX
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09F3KH6MK
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 10% para ASIN B0GFPF813D
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 12% para ASIN B0GG7729B4
+30/12/2026 04:37:02 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B09RMKYRYS
+30/12/2026 04:37:02 [INFO   ]   Scraped: 20 productos (10 con oferta, 10 sin descuento)
+30/12/2026 04:37:02 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+30/12/2026 04:37:02 [DEBUG  ]     1. [B0C2Z7MHJK] Chicco Sonajero Mono, con Suave mordedor para dent | 33% dto | 0 vals | 0 ventas
+30/12/2026 04:37:02 [DEBUG  ]     2. [B0DSG6WGSX] VTech-Baby Iglú Proyector Peluchito Pingüino, Jugu | 18% dto | 0 vals | 100 ventas
+30/12/2026 04:37:02 [DEBUG  ]     3. [B0DRJWY73C] VTech-Baby Reproductor Musical Graba Canta y Baila | 14% dto | 0 vals | 0 ventas
+30/12/2026 04:37:02 [DEBUG  ]     4. [B0GG7729B4] VTech-Baby Nube Musical Arcoíris Doremi | 12% dto | 0 vals | 0 ventas
+30/12/2026 04:37:02 [DEBUG  ]     5. [B08THWFY5T] VTech-Baby Volante Descubrimientos. Sonajero activ | 11% dto | 0 vals | 100 ventas
+30/12/2026 04:37:02 [INFO   ]   ELEGIDO para categoria: Chicco Sonajero Mono, con Suave mordedor para... (33% dto, 0 valoraciones, ASIN: B0C2Z7MHJK)
+30/12/2026 04:37:02 [INFO   ] 
+30/12/2026 04:37:02 [INFO   ] --- Categoria: Baneras ---
+30/12/2026 04:37:06 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 200 None
+30/12/2026 04:37:07 [DEBUG  ]   Badge no encontrado; usando descuento calculado 9% para ASIN B0B9HQDZ6H
+30/12/2026 04:37:07 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0GR1LLCXD
+30/12/2026 04:37:07 [DEBUG  ]   Badge no encontrado; usando descuento calculado 11% para ASIN B0G441DD61
+30/12/2026 04:37:07 [DEBUG  ]   Badge no encontrado; usando descuento calculado 22% para ASIN B0C4TH7DRW
+30/12/2026 04:37:07 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B099K1D44C
+30/12/2026 04:37:07 [INFO   ]   Scraped: 20 productos (5 con oferta, 15 sin descuento)
+30/12/2026 04:37:07 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+30/12/2026 04:37:07 [DEBUG  ]     1. [B0C4TH7DRW] Jané Bañera Hinchable Bebé 3 Posiciones, desde Nac | 22% dto | 0 vals | 0 ventas
+30/12/2026 04:37:07 [DEBUG  ]     2. [B099K1D44C] BÉABA Bañera Pop Up Camele'o para Bebé, Plegable,  | 15% dto | 0 vals | 0 ventas
+30/12/2026 04:37:07 [DEBUG  ]     3. [B0GR1LLCXD] Chicco Cambiador Plegable Soft Bubble Armonía, Cam | 11% dto | 0 vals | 0 ventas
+30/12/2026 04:37:07 [DEBUG  ]     4. [B0G441DD61] Maxi-Cosi Indigo Bañera Bébé Plegable, 0-4 Años, M | 11% dto | 0 vals | 0 ventas
+30/12/2026 04:37:07 [DEBUG  ]     5. [B0B9HQDZ6H] Bañera Plegable Bebé Con Asiento De Baño Antidesli | 9% dto | 0 vals | 100 ventas
+30/12/2026 04:37:07 [INFO   ]   ELEGIDO para categoria: Jané Bañera Hinchable Bebé 3 Posiciones, desd... (22% dto, 0 valoraciones, ASIN: B0C4TH7DRW)
+30/12/2026 04:37:07 [INFO   ] 
+30/12/2026 04:37:07 [INFO   ] --- Categoria: Camaras seguridad ---
+30/12/2026 04:37:07 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 25/12 09:47 (hace 4 dias, faltan ~3 dias)
+30/12/2026 04:37:07 [INFO   ] 
+30/12/2026 04:37:07 [INFO   ] --- Categoria: Alimentacion ---
+30/12/2026 04:37:10 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+30/12/2026 04:37:10 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+30/12/2026 04:37:10 [INFO   ]   No hay productos con descuento en esta categoria
+30/12/2026 04:37:10 [INFO   ] 
+30/12/2026 04:37:10 [INFO   ] --- Categoria: Tronas ---
+30/12/2026 04:37:10 [DEBUG  ]   Limite semanal OK: ultima publicacion hace 7 dias (supera los 7 requeridos)
+30/12/2026 04:37:13 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=trona+bebe HTTP/1.1" 200 None
+30/12/2026 04:37:14 [DEBUG  ]   Badge no encontrado; usando descuento calculado 33% para ASIN B0CRZ6KCMR
+30/12/2026 04:37:14 [DEBUG  ]   Badge no encontrado; usando descuento calculado 6% para ASIN B0H82G99RH
+30/12/2026 04:37:14 [DEBUG  ]   Badge no encontrado; usando descuento calculado 8% para ASIN B08MBF2WTM
+30/12/2026 04:37:14 [DEBUG  ]   Badge no encontrado; usando descuento calculado 15% para ASIN B0GRW8GNJ6
+30/12/2026 04:37:14 [DEBUG  ]   Badge no encontrado; usando descuento calculado 16% para ASIN B0F24LQS29
+30/12/2026 04:37:14 [INFO   ]   Scraped: 20 productos (3 con oferta, 17 sin descuento)
+30/12/2026 04:37:14 [DEBUG  ]   Top candidatos antes de filtros anti-duplicacion:
+30/12/2026 04:37:14 [DEBUG  ]     1. [B0CRZ6KCMR] Bebeconfort Lily Trona, 9-15 kg, Mineral Green | 33% dto | 0 vals | 0 ventas
+30/12/2026 04:37:14 [DEBUG  ]     2. [B08MBF2WTM] kk Kinderkraft Trona Bebé de Madera ENOCK, Evoluti | 8% dto | 0 vals | 0 ventas
+30/12/2026 04:37:14 [DEBUG  ]     3. [B0H82G99RH] Lionelo Matt Trona Evolutiva Bebé 3 en 1, Plegable | 6% dto | 0 vals | 0 ventas
+30/12/2026 04:37:14 [INFO   ]   ELEGIDO para categoria: Bebeconfort Lily Trona, 9-15 kg, Mineral Gree... (33% dto, 0 valoraciones, ASIN: B0CRZ6KCMR)
+30/12/2026 04:37:14 [INFO   ] 
+30/12/2026 04:37:14 [INFO   ] --- Categoria: Vajilla bebe ---
+30/12/2026 04:37:14 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 26/12 21:21 (hace 3 dias, faltan ~4 dias)
+30/12/2026 04:37:14 [INFO   ] 
+30/12/2026 04:37:14 [INFO   ] --- Seleccion global (ranking de mejores por categoria) ---
+30/12/2026 04:37:14 [INFO   ]   1. [B0CRZ6KCMR] Bebeconfort Lily Trona, 9-15 kg, Mineral... | 33% dto | cat: Tronas
+30/12/2026 04:37:14 [INFO   ]   2. [B0C2Z7MHJK] Chicco Sonajero Mono, con Suave mordedor... | 33% dto | cat: Juguetes
+30/12/2026 04:37:14 [INFO   ]   3. [B0C4TH7DRW] Jané Bañera Hinchable Bebé 3 Posiciones,... | 22% dto | cat: Baneras [cat. reciente]
+30/12/2026 04:37:14 [INFO   ] 
+30/12/2026 04:37:14 [INFO   ] >>> OFERTA SELECCIONADA PARA PUBLICAR:
+30/12/2026 04:37:14 [INFO   ]     Titulo:    Bebeconfort Lily Trona, 9-15 kg, Mineral Green
+30/12/2026 04:37:14 [INFO   ]     Categoria: Tronas | Descuento: 33%
+30/12/2026 04:37:14 [INFO   ]     Precio:    33,05 € (antes: 49,58 €)
+30/12/2026 04:37:14 [INFO   ]     ASIN:      B0CRZ6KCMR | Valoraciones: 0 | Ventas: 0
+30/12/2026 04:37:14 [INFO   ]     URL:       https://www.amazon.es/dp/B0CRZ6KCMR?tag=juegosenoferta-21
+30/12/2026 04:37:14 [DEBUG  ]     Enviando con foto: https://m.media-amazon.com/images/I/61RzlFb10WL._AC_UL320_.jpg
+30/12/2026 04:37:14 [DEBUG  ] Starting new HTTPS connection (1): api.telegram.org:443
+30/12/2026 04:37:14 [DEBUG  ] https://api.telegram.org:443 "POST /bot8309205336:AAFhfeYUrhteimgv7GMHpxwEDKwl3zmGnuU/sendPhoto HTTP/1.1" 200 1166
+30/12/2026 04:37:14 [INFO   ] Mensaje enviado a Telegram correctamente (con foto)
+30/12/2026 04:37:14 [DEBUG  ] Historial de categorias actualizado: Tronas, Toallitas, Chupetes, Baneras
+30/12/2026 04:37:14 [DEBUG  ] Timestamp de limite semanal actualizado para categoria 'Tronas'
+30/12/2026 04:37:14 [INFO   ] 
+30/12/2026 04:37:14 [INFO   ] ============================================================
+30/12/2026 04:37:14 [INFO   ] FIN - 1 oferta publicada en Telegram
+30/12/2026 04:37:14 [INFO   ] ============================================================
