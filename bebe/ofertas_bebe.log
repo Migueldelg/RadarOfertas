@@ -168341,3 +168341,103 @@
 01/01/2027 19:22:41 [INFO   ] ============================================================
 01/01/2027 19:22:41 [INFO   ] FIN - 1 oferta publicada en Telegram
 01/01/2027 19:22:41 [INFO   ] ============================================================
+02/01/2027 01:46:58 [INFO   ] ============================================================
+02/01/2027 01:46:58 [INFO   ] INICIO - BUSCADOR DE OFERTAS DE BEBE | Amazon.es -> Telegram
+02/01/2027 01:46:58 [INFO   ] Tag de afiliado: juegosenoferta-21 | Hora: 02/01/2027 01:46
+02/01/2027 01:46:58 [INFO   ] ============================================================
+02/01/2027 01:46:58 [INFO   ] Historial cargado: 5 ASINs en ventana de 48h (ignorados 0 expirados)
+02/01/2027 01:46:58 [INFO   ] Ultimas categorias publicadas (anti-repeticion): Biberones, Camaras seguridad, Baneras, Juguetes
+02/01/2027 01:46:58 [DEBUG  ] Ultimos titulos guardados para anti-similitud: 4 titulos
+02/01/2027 01:46:58 [DEBUG  ]   Categoria 'Camaras seguridad' con limite semanal: ultima publicacion hace 0 dias (01/01 10:36)
+02/01/2027 01:46:58 [DEBUG  ]   Categoria 'Chupetes' con limite semanal: ultima publicacion hace 3 dias (29/12 05:38)
+02/01/2027 01:46:58 [DEBUG  ]   Categoria 'Tronas' con limite semanal: ultima publicacion hace 2 dias (30/12 04:37)
+02/01/2027 01:46:58 [DEBUG  ]   Categoria 'Vajilla bebe' con limite semanal: ultima publicacion hace 6 dias (26/12 21:21)
+02/01/2027 01:46:58 [INFO   ] Anti-repeticion de categoria: se evitaran las ultimas 4 categorias [Biberones, Camaras seguridad, Baneras, Juguetes]
+02/01/2027 01:46:58 [INFO   ] Anti-titulo-similar activo para categorias Chupetes, Juguetes (4 titulos recientes guardados)
+02/01/2027 01:46:58 [INFO   ] 
+02/01/2027 01:46:58 [INFO   ] --- Categoria: Panales ---
+02/01/2027 01:47:02 [DEBUG  ] Starting new HTTPS connection (1): www.amazon.es:443
+02/01/2027 01:47:03 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:47:03 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 10s
+02/01/2027 01:47:14 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:47:14 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 - Reintentando en 16s
+02/01/2027 01:47:33 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:47:33 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=pa%C3%B1ales+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=pañales+bebe&rh=n%3A1703495031
+02/01/2027 01:47:33 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:47:33 [INFO   ] 
+02/01/2027 01:47:33 [INFO   ] --- Categoria: Toallitas ---
+02/01/2027 01:47:37 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:47:37 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 8s
+02/01/2027 01:47:47 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:47:47 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 - Reintentando en 16s
+02/01/2027 01:48:06 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=toallitas+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:48:06 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=toallitas+bebe&rh=n%3A1703495031
+02/01/2027 01:48:06 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:48:06 [INFO   ] 
+02/01/2027 01:48:06 [INFO   ] --- Categoria: Cremas bebe ---
+02/01/2027 01:48:08 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+02/01/2027 01:48:08 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 7s
+02/01/2027 01:48:17 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+02/01/2027 01:48:17 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete - Reintentando en 17s
+02/01/2027 01:48:38 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=crema+bebe+culete HTTP/1.1" 503 1997
+02/01/2027 01:48:38 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=crema+bebe+culete | URL: https://www.amazon.es/s?k=crema+bebe+culete
+02/01/2027 01:48:38 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:48:38 [INFO   ] 
+02/01/2027 01:48:38 [INFO   ] --- Categoria: Leche en polvo ---
+02/01/2027 01:48:40 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+02/01/2027 01:48:40 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 6s
+02/01/2027 01:48:50 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+02/01/2027 01:48:50 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe - Reintentando en 17s
+02/01/2027 01:49:10 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=leche+en+polvo+bebe HTTP/1.1" 503 1997
+02/01/2027 01:49:10 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=leche+en+polvo+bebe | URL: https://www.amazon.es/s?k=leche+en+polvo+bebe
+02/01/2027 01:49:10 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:49:10 [INFO   ] 
+02/01/2027 01:49:10 [INFO   ] --- Categoria: Chupetes ---
+02/01/2027 01:49:10 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 29/12 05:38 (hace 3 dias, faltan ~4 dias)
+02/01/2027 01:49:10 [INFO   ] 
+02/01/2027 01:49:10 [INFO   ] --- Categoria: Biberones ---
+02/01/2027 01:49:12 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:49:12 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 7s
+02/01/2027 01:49:22 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:49:22 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 - Reintentando en 14s
+02/01/2027 01:49:40 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=biberones+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:49:40 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=biberones+bebe&rh=n%3A1703495031
+02/01/2027 01:49:40 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:49:40 [INFO   ] 
+02/01/2027 01:49:40 [INFO   ] --- Categoria: Juguetes ---
+02/01/2027 01:49:44 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:49:44 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 6s
+02/01/2027 01:49:53 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:49:53 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 - Reintentando en 13s
+02/01/2027 01:50:09 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=juguetes+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:50:09 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=juguetes+bebe&rh=n%3A1703495031
+02/01/2027 01:50:09 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:50:09 [INFO   ] 
+02/01/2027 01:50:09 [INFO   ] --- Categoria: Baneras ---
+02/01/2027 01:50:13 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:50:13 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 - Reintentando en 6s
+02/01/2027 01:50:22 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:50:22 [WARNING] Error al obtener pagina (intento 2/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 - Reintentando en 16s
+02/01/2027 01:50:41 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 HTTP/1.1" 503 1997
+02/01/2027 01:50:41 [ERROR  ] Fallo definitivo al obtener pagina tras 3 intentos: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=ba%C3%B1era+bebe&rh=n%3A1703495031 | URL: https://www.amazon.es/s?k=bañera+bebe&rh=n%3A1703495031
+02/01/2027 01:50:41 [WARNING]   No se pudo obtener la pagina, saltando categoria
+02/01/2027 01:50:41 [INFO   ] 
+02/01/2027 01:50:41 [INFO   ] --- Categoria: Camaras seguridad ---
+02/01/2027 01:50:41 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 01/01 10:36 (hace 0 dias, faltan ~7 dias)
+02/01/2027 01:50:41 [INFO   ] 
+02/01/2027 01:50:41 [INFO   ] --- Categoria: Alimentacion ---
+02/01/2027 01:50:44 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 503 1997
+02/01/2027 01:50:44 [WARNING] Error al obtener pagina (intento 1/3): 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=potitos+bebe+papilla - Reintentando en 8s
+02/01/2027 01:50:55 [DEBUG  ] https://www.amazon.es:443 "GET /s?k=potitos+bebe+papilla HTTP/1.1" 200 None
+02/01/2027 01:50:56 [INFO   ]   Scraped: 20 productos (0 con oferta, 20 sin descuento)
+02/01/2027 01:50:56 [INFO   ]   No hay productos con descuento en esta categoria
+02/01/2027 01:50:56 [INFO   ] 
+02/01/2027 01:50:56 [INFO   ] --- Categoria: Tronas ---
+02/01/2027 01:50:56 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 30/12 04:37 (hace 2 dias, faltan ~5 dias)
+02/01/2027 01:50:56 [INFO   ] 
+02/01/2027 01:50:56 [INFO   ] --- Categoria: Vajilla bebe ---
+02/01/2027 01:50:56 [INFO   ]   SALTADA por limite semanal: ultima publicacion el 26/12 21:21 (hace 6 dias, faltan ~1 dias)
+02/01/2027 01:50:56 [INFO   ] 
+02/01/2027 01:50:56 [INFO   ] ============================================================
+02/01/2027 01:50:56 [INFO   ] RESULTADO: No hay ofertas nuevas para publicar en este ciclo
+02/01/2027 01:50:56 [INFO   ] ============================================================
